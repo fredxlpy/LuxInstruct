@@ -1,1081 +1,1081 @@
 [
     {
-        "instruction":"Write an eye-catching headline for the news article below:\n\"In a statement, two former ministers from the Luxembourg Socialist Socialist Workers' Party (LSAP) announced that they will step down from their board positions at East West United Bank and Sistema, respectively. Jeannot Krecké, the former Minister of the Economy, was active at East West United Bank, while former Deputy Prime Minister Etienne Schneider held a position with the Russian conglomerate Sistema. Ever since Russia decided to invade Ukraine, both men have been publicly criticised for holding on to their positions. Both Krecké and Schneider have now stepped down from their positions after days of \"working in the best interest of employees and their families in Luxembourg\". The statement further notes that both former politicians \"hope that this unacceptable and cruel war will end quickly\".\"",
-        "output":"Jeannot Krecké an Etienne Schneider zéie sech aus Conseilen zeréck",
+        "instruction":"Propose a top-line title for this breaking news article:\n\"The new website was officially presented on Monday, offering a new way to start and support online petitions, with individual pages now available in Luxembourgish, German, French, and English. Nancy Arendt, president of the Chamber's petition commission, presented the website and highlighted its new features, most notably the introduction of English as a navigating language: The website has been designed to make the civil engagement tool more inclusive and accessible. Nevertheless, petitions must still be written in one of the country's official administrative languages: Luxembourgish, German, or French. The platform and all its features are also accessible via smartphone or tablet. On average, one petition is put forward every day. Since the initial launch of the tool, more than 1,500 petitions gathered a sufficient amount of signatures to be discussed in the Chamber of Deputies. The next debate on a public petition will be held next week, which focuses on privatisation tendencies in the education sector.\"",
+        "output":"Ëffentlech an einfach Petitioune méi accessibel fir jiddweree maachen",
         "instruction_lang":"en",
         "type":"article_to_title"
     },
     {
-        "instruction":"Distill the most newsworthy point into a headline:\n\"A plan to purchase and use three transport helicopters in close cooperation with our Belgian neighbours has been abandoned, as the Belgian Army has decided to make less use of helicopters. As a consequence, the Luxembourg government has dropped the project, which would have cost half a billion euro. This emerges from areply by the Minister of Defence François Bauschto a parliamentary request by ADR deputy Fernand Kartheiser.\"",
-        "output":"Lëtzebuerg kritt elo awer keng Militärhelikopteren",
+        "instruction":"Generate a headline that captures the essence of this news article:\n\"The CGDIS was called out three times in response to three separate accidents on Thursday and treating four people for injuries. At 5.29pm, an accident was reported in Rollingen, where a car had collided with a tree, injuring two. Two ambulance units from Lintgen and Ettelbruck and the fire brigade from Mersch were called to the scene. Just under an hour later, at 6.27pm, a two vehicle crash was called in between Mamer and Holzem. The ambulance and fire service from Mamer were on site. Another accident in Mamer happened around 7.30pm, this time involving three cars on route d'Arlon. Here, too, the Mamer services were i attendance.\"",
+        "output":"Zwee Accidenter ma all Kéiers zwee Ween",
         "instruction_lang":"en",
         "type":"article_to_title"
     },
     {
-        "instruction":"Based on the following news report, craft a headline:\n\"Due to the ongoing pandemic, the 6th edition of the Luxembourg Art Week had to be held online. A total of 1,500 pieces from 450 artists were exposed in the 3D space, which was designed by the Leipzig agency \"cura \". The exhibition space drew around 30,000 visitors from 90 different countries this year, which is more than twice the amount of people that gathered on previous editions. Officials further reported 150,000 clicks on their website. Due to the unexpected success of the digital exhibition, the organisers already decided to retain this method for the 2021 edition, even if a physical space can be filled as well.\"",
-        "output":"30.000 Visiteuren hu sech fir dës Editioun d'Exposanten ugekuckt",
+        "instruction":"Suggest a succinct and informative headline for the article:\n\"The Grand Ducal court announced on Monday morning that Princess Alexandra and Nicolas Bagory will marry in spring of 2023. 31-year-old Princess Alexandra, only daughter of Grand Duke Henri and Grand Duchess Maria Teresa, will marry Nicolas Bagory in spring next year. Bagory was born on 11 November 1988 and grew up in Brittany in France. He later studied political science and classical studies and now works in the cultural sector.\"",
+        "output":"Prinzessin Alexandra an den Nicolas Bagory hu sech verloobt",
         "instruction_lang":"en",
         "type":"article_to_title"
     },
     {
-        "instruction":"Craft a headline suitable for an online front page:\n\"Minister of Health Paulette Lenert explained that as long as no new, more dangerous variants appear, the current measures should suffice. \"For the time being, all is well as far as Covid-19 is concerned,\" the Luxembourg Socialist Workers' Party (LSAP) politician said in an interview with the newspaper Tageblatt on Saturday. \"We cannot predict what will happen in the next few weeks or whether we need to reintroduce certain stricter measures,\" Lenert said, adding that if a new, more contagious variant appears, the effectiveness of the vaccines could be reduced, and residents would have to be more vigilant again. \"An emergency plan with tougher restrictions is already in place in case of need, but it is clear that we don't need it for the time being\", the minister added. The latest Covid-19 law is in force until the end of October.\"",
-        "output":"Alles am grénge Beräich, seet d'Paulette Lenert",
+        "instruction":"Your task is to write a headline summarizing this news article:\n\"A 42-year-old man wanted by Brazilian authorities for murder in his home country was arrested in Esch on Friday, judicial police report. Interpol had issued an international arrest warrant for the man. On Friday, judicial police arrested the Brazilian citizen with support from a special police unit belonging to the Esch-sur-Alzette police department. On 23 January 2020, the criminal was sentenced to 16.5 years in prison. It is unclear since when the fugitive was in Luxembourg. He is currently in prison in Luxembourg and awaiting extradition to Brazil.\"",
+        "output":"42 Joer ale brasilianesche Staatsbierger festgeholl",
         "instruction_lang":"en",
         "type":"article_to_title"
     },
     {
-        "instruction":"Invent a news headline that fits the story below:\n\"Two thieves distracted an individual in Luxembourg City and stole his necklace. On Sunday morning, a man was harassed by two individuals on Rue des Bains at around 3.10 am. They hit him in the chest area, pushed him and left. It was only later that the victim realised his necklace was gone. In another incident, this time in Esch-sur-Alzette, a motorist was speeding in a roundabout on Place de la Frontière at 6.30 am on Sunday. When stopped by the police, it turned out that, not only had the driver been drinking, he also had a driving license restriction in place that only allows him to drive to and from work. The man in question was fined.\"",
-        "output":"Ausgetrickst an der Biedergaass an der Stad",
+        "instruction":"Condense this online news article into a headline:\n\"Luxembourg police have reported multiple burglaries in Contern and Ernster, as well as incidents of car break-ins in the City and in Bettembourg. On Sunday morning, a home on Op der Haangels in Contern was broken into, where a bedroom was searched. The police bulletin does not specify if any items were stolen. However, valuables were taken in Ernster after a break-in on Rue Principale. Police investigations were in place at both locations.In another incident on Sunday morning, a person attempted to break into several cars in Limpertsberg, damaging the vehicles in the process. The suspect, who was reportedly intoxicated and behaved aggressively, was arrested.Later that evening, a car parked on Rue de la Scierie in Bettembourg was broken into, with some coins and cigarettes reported stolen.Police are advising the public to avoid leaving valuables in vehicles and to ensure cars are securely locked, even if only left unattended for a short time.\"",
+        "output":"Et gouf an e puer Haiser, grad ewéi an Autoen agebrach",
         "instruction_lang":"en",
         "type":"article_to_title"
     },
     {
-        "instruction":"Come up with a headline that reflects the main story:\n\"Emergency services report two accidents in Luxembourg on Tuesday evening, which left a total of four people with injuries. A motorcycle was hit by a car on Rue de Luxembourg in Rollingen at 5.30pm on Tuesday. The motorcyclist suffered injuries and was treated by emergency services from Ettelbruck and Lintgen. Three people were injured when two cars collided in the 'Riesenhaff' industrial zone in Rambrouch at around 6pm. In Esch-sur-Alzette, emergency services were called to Rue Nelson Mandela at 7.15pm, but it turned out to be a false alarm.\"",
-        "output":"Véier Blesséierter am Stroosseverkéier en Dënschdeg den Owend",
+        "instruction":"Craft a headline suitable for an online front page:\n\"Doel 1 nuclear power station is one of two nuclear Belgian power plants based in east Flanders. The Doel 1 nuclear power station has been switched off since Monday due to a faulty section in the cooling network. Initially, it was officially confirmed that maintenance work had to be carried out on the station. However, as Belgian media reported this weekend, a leak in the nuclear part of the plant is causing problems. More precisely, they refer to a leak in the cooling network. A spokeswoman for the operating company stated that they are only dealing with minimal leakage, and that it does not represent a safety threat. Despite the alleged absence of a health risk, the reactor will stay out-of-service over the summer. It appears that it would be too difficult to complete the repair work, while in operation, due to the presence of radioactivity in that section of the reactor. Still, Belgian politicians have demanded clarification on the issue and socialists have called on the Belgian parliament for an urgent meeting of the Commission for Nuclear Safety.\"",
+        "output":"Belsch Medie melle Fuite am Reakter Doel 1",
         "instruction_lang":"en",
         "type":"article_to_title"
     },
     {
-        "instruction":"Summarize the key point of this news story in a headline:\n\"According to Munich daily \"tz,\" FC Bayern Munich star Kingsley Coman was involved in a serious car accident, wrecking his 720 hp McLaren. The serious accident allegedly occurred on the A95 motorway. Coman has been known for posing in front of his 720 hp McLaren 720S Coupe on Instagram. The car was registered in Luxembourg. Police are yet to confirm whether the French football player was really involved in an accident with his sports-car. According to tz, the crash took place on 23 December around 6.55 am. Coman was reportedly driving on the A95 Munich-Starnberg. Despite wet conditions, Coman hit the pedal as soon as the 80 km\/h speed limit was lifted. He consequently lost control over his vehicle and crashed into the guardrails. Nobody suffered injured. Coman was not excessively speeding but merely underestimated the power of his engine, tz writes. With individual car parts scattered across the three lanes of the motorway, the vehicle is a total loss.\"",
-        "output":"Crash op Autobunn bei München mat Lëtzebuerger Auto?",
+        "instruction":"Based on the following news report, craft a headline:\n\"The police conducted alcohol checks during the night from Saturday to Sunday, between Hesperange and Itzig, as well as at several locations in the city, as ordered by the public prosecutor. On Saturday evening, 163 drivers underwent breathalyzer tests, with 17 exceeding the legal alcohol limit. Three drivers had their licenses confiscated on the spot.In addition to the controls between Hesperange and Itzig, additional controls took place in Mertzig and Vianden between 5.30pm and 9.15pm – 433 drivers were checked. Seven of them were found to be over the legal alcohol limit, and one driver had their license seized immediately.\"",
+        "output":"Eng Rei Automobilisten hu misse wéinst Alkohol aus dem Verkéier gezu ginn",
         "instruction_lang":"en",
         "type":"article_to_title"
     },
     {
-        "instruction":"Given the following news article, what would be the best headline?\n\"Danel Sinani could become the first Luxembourg national to feature in the English Premier League after signing for Norwich City. Sinani, who currently plays for Luxembourg side F91 Dudelange, confirmed that he has signed a three-year contract with Norwich City after months of speculation. He will join the East Anglian side after the transfer window officially opens in June. The Canaries, managed by German coach Daniel Farke, have been rooted to the bottom of the Premier League table for most of the season and are favourites for relegation. At this point in time, however, it is not yet known whether the Premier League season can or will be finished. It is thus unclear whether the striker will play in the Premier League or the second-tier Championship. Sinani has scored 14 goals in 16 league matches this season, adding 4 more goals to his account in the Europa League.\"",
-        "output":"Danel Sinani wiesselt bei Norwich City ",
+        "instruction":"Suggest a succinct and informative headline for the article:\n\"Prior to arriving in Luxembourg in mid-October, the family spent two months hiding in a basement somewhere in the Afghan capital. During that period, Austrian journalist Christa Zöchling did everything in her power to save the family from the Taliban. The judge's brother has already been living in Austria for several years, but the local government was still unwilling to help in the matter. Zöchling spent weeks retracing the family's steps to organise a rescue mission. After a number of setbacks and some additional help from renowned German journalist and feminist Alice Schwarzer, they eventually managed to approve a Luxembourgish visa for the family, and help them cross the Pakistani border. From there, the judge and her family first travelled to Istanbul, from where they made the final trip to the Grand Duchy.\"",
+        "output":"Komplizéiert Flucht vu Kabul bis op Lëtzebuerg",
         "instruction_lang":"en",
         "type":"article_to_title"
     },
     {
-        "instruction":"Imagine you’re a journalist – write a headline for this piece:\n\"No audience, limited guests, but high emotions - Saturday's Télévie raised €975,136 for the fight against cancer in spite of coronavirus restrictions. Originally scheduled for April, the 19th edition of the televised fundraiser was disrupted by the coronavirus pandemic, as were many other events. However, the Télévie organisers were not prepared to abandon the event entirely, and after much preparation, the fundraiser finally took place this past weekend. RTL followed behind the scenes to record the event, which was adapted to suit health measures and restrictions.\"",
-        "output":"Hannert de Kulisse vun der 19. Editioun",
+        "instruction":"Summarize the key point of this news story in a headline:\n\"On Friday evening 6 drivers had their driving licence withdrawn following checks near Luxembourg city centre. Three alcohol checks were conducted on Friday night near the city centre: Côte d'Eich, Avenue John F. Kennedy and route d'Arlon. Between shortly before midnight and 4.15am, 105 drivers were tested out of which 8 of the tests were positive. Two driving licences were withdrawn instantly. Four other driving licences were withdrawn by the police in Schuttrange, Capellen, Avenue de la Gare in the city and between Waldhof and Junglinster, all due to drink-driving. Also on Friday at 11.30 pm, a man had his mobile phone stolen in the Kinnekswiss park next to the Schueberfouer. A man deliberately bumped into the victim as he was making a call, at which point a second perpetrator grabbed his phone. Neither of the two thieves were caught.\"",
+        "output":"6 Permise wéinst Alkohol um Steier ofgeholl",
         "instruction_lang":"en",
         "type":"article_to_title"
     },
     {
-        "instruction":"Given the following news article, what would be the best headline?\n\"Banks and other credit institutions in Luxembourg have experienced a substantial increase in margins, as reported by the Supervisory Commission of the Financial Centre (CSSF). Comparing the first quarter of this year to the corresponding period last year, margins surged by 66%. The CSSF attributes this surge in margins to the progressive rise in interest rates. In addition, bank fees have seen a more modest increase of 7.2%. Consequently, the Luxembourg financial sector achieved a profit of approximately €2 billion during the first quarter.\"",
-        "output":"Banken hunn am 1. Trimester 66% méi Marge gemaach",
+        "instruction":"Pick a headline that would summarize the article below:\n\"Fuel prices continue to climb for the third time in a week. Super unleaded (98) petrol jumps up by 2.5 cents per litre from Wednesday, costing €1.879 per litre, while diesel will now cost €1.573 per litre - a 3.6 cent increase. Heating oil will also go up in price, as 10ppm rises by 4.2 cents to €1.026 per litre.\"",
+        "output":"Diesel an 98er Bensinn ginn nach emol méi deier",
         "instruction_lang":"en",
         "type":"article_to_title"
     },
     {
-        "instruction":"Écris un titre de journal pour cet article :\n\"Lundi soir, le champion de Luxembourg actuel s'est séparé avec \"effet immédiat\" de son entraîneur. Il est remplacé par Patrick Hesse. Patrick Hesse (1957) était entraîneur-adjoint de Dominique Bijotat au FC Metz la saison dernière. Actuellement, le numéro 2 du classement, Dudelange, a 7 points de retard sur le 1er, Fola.\"",
-        "output":"BGL Ligue: F91 trennt sech vum Trainer Didier Philippe",
+        "instruction":"Résume cet article en une ligne de titre :\n\"En ce 1er jour de l'année, le centre d'intervention D'Echternach n'a pas chômé. Après plusieurs interventions dans la nuit de la St Sylvestre, il a été appelé jeudi peu avant midi au lycée pour un feu. Sur place, les pompiers ont constaté que seul un tas de papiers était en feu dans la cour. Ensuite le CI a été envoyé route de Luxembourg où une conduite d'eau posait problème. Comme la situation était sérieuse, des sacs de sable ont été déposés préventivement et une société spécialisée a été appelée sur les lieux pour s'occuper de la fuite. Le CI d'Echternach est intervenu avec 12 hommes.\"",
+        "output":"E klengt Feier am Haff vum Lycée an eng Waasserfuite",
         "instruction_lang":"fr",
         "type":"article_to_title"
     },
     {
-        "instruction":"Invente un titre dynamique qui reflète bien cet article :\n\"Le ministère de la Santé a confirmé à la rédaction de RTL une rupture temporaire d'approvisionnement en cannabis médicinal. Face à un manque d'approvisionnement, plus aucun nouveau patient ne peut démarrer un traitement basé sur le cannabis médical au Luxembourg. La Direction de la Santé a adressé une recommandation aux médecins afin que les patients qui ont déjà commencé un traitement à base de cannabis médicinal aient temporairement un accès prioritaire aux produits. La volonté des autorités est d'éviter que ces patients doivent éventuellement interrompre leur traitement de manière non désirée. La Direction de la Santé a également communiqué aux médecins des possibilités de traitement alternatives. Elle n'a pas précisé la cause de cette pénurie de cannabis médicinal au Luxembourg, ni la date à laquelle les stocks de produits seront revenus à la normale. De nouveaux patients seront de nouveau acceptés une fois que l'approvisionnement sera assuré. Aujourd'hui, les produits à base de cannabis prescrits au Luxembourg sont exportés du Canada.\"",
-        "output":"Limitéierte Stock vum medezinesche Cannabis, schonn 21 kg Bléie verschriwwen",
+        "instruction":"Synthétise ce passage sous forme de titre de presse :\n\"La famille luxembourgeoise Lechat a découvert l'huître la plus longue du monde dans le parc naturel de Knokke, selon la \"Gazet van Antwerpen\". L'exemplaire déniché mesure 38 centimètres et approche les 25 ans. Cette huitre mesure 2,5 centimètres de plus que le record actuel.\"",
+        "output":"Wahrscheinlech längsten Auster vun der Welt fonnt ginn",
         "instruction_lang":"fr",
         "type":"article_to_title"
     },
     {
-        "instruction":"Quel serait le titre idéal pour ce texte ?\n\"Tous les matchs de mercredi en promotion d'honneur et dans les divisions inférieures sont annulés en raison des conditions météorologiques actuelles. Les matchs de jeunes avaient déjà été annulés. La FLF décidera mercredi ou jeudi matin si les matchs de 1e division pourront avoir lieu.\"",
-        "output":"FLF: Éirepromotioun, ënnescht Divisiounen e Mëttwoch ofgesot",
+        "instruction":"Rédige un titre accrocheur pour cet article :\n\"Dimanche soir une piétonne a été renversée par une voiture à Kleinbettingen après avoir voulu traverser la rue dans un virage. L'automobiliste qui l'a percutée a dû se soumettre à un test d'alcoolémie. Vu que le résultat était positif, il a dû abandonner son permis. La femme blessée a été transportée à l'hôpital.\"",
+        "output":"Klengbetten: Fra gouf ugestouss - Automobilist hat gedronk",
         "instruction_lang":"fr",
         "type":"article_to_title"
     },
     {
-        "instruction":"Génère un titre pour l'article de presse suivant :\n\"Les équipes de secours du Luxembourg sont toujours prêtes à intervenir en cas d'urgence, comme c'était encore le cas ces dernières heures à Mertert et à Wiltz. Une première alerte a été donnée vendredi soir vers 17h40 pour un incendie dans la rue du Pont à Mertert. Le feu s'était déclaré dans la salle de bains d'une habitation, les pompiers ont pris en charge deux personnes blessées dans l'incendie. Ensuite, vers 21h30, un accident s'est produit dans la rue Michel Thilges à Wiltz. Un cycliste a été percuté par une voiture, l'ambulance de Wiltz était sur place afin de venir en aide à la victime.\"",
-        "output":"E Feier zu Mäertert an en Accident zu Wolz",
+        "instruction":"Imagine un titre de couverture pour cet article :\n\"Les autorités luxembourgeoises de sécurité alimentaire ont procédé au rappel des brioches tressées nature et pépites de chocolat de la marque \"Brioche Pasquier\". Les supermarchés Auchan ont informé le Commissariat du gouvernement à la qualité, à la fraude et à la sécurité alimentaire, de la présence éventuelle de corps étrangers, précisément de morceaux de verre, dans les produits suivants: \"Brioche tressée nature\" et \"Brioche tressée pépites de chocolat\". L'ingestion d'un morceau de verre peut provoquer des blessures internes.\"",
+        "output":"Opgepasst op Glasstécker a Briosch vun der Mark \"Pasquier\"",
         "instruction_lang":"fr",
         "type":"article_to_title"
     },
     {
-        "instruction":"Formule une phrase titre pour ce passage :\n\"La banque centrale luxembourgeoise a signé un \"Memorandum of Understanding\" avec People’s Bank of China. C'est ce que la BCL a fait savoir dimanche dans un communiqué. SIGNATURE D’UN « MEMORANDUM OF UNDERSTANDING » ENTRE LA BANQUE POPULAIRE DE CHINE ET LA BANQUE CENTRALE DU Luxembourg En date du 28 juin 2014, M. Gaston Reinesch, Gouverneur de la Banque centrale du Luxembourg (BCL), et M. Xiaochuan Zhou, Gouverneur de la Banque populaire de Chine (PBoC), ont signé un « Memorandum of Understanding (MoU) » en marge de l’Assemblée générale de la Banque des Règlements Internationaux qui s’est tenue à Bâle. Le « MoU » vise à établir une coopération entre les deux institutions en termes de surveillance (oversight), d’échange d’informations et d’évaluation concernant le marché en renminbi en vue d’une désignation prochaine, par la PBoC, d’une banque de compensation en renminbi au Luxembourg. Dans ce cadre, la BCL fera le suivi du marché en renminbi au Luxembourg et partagera les données pertinentes avec la PBoC.\"",
-        "output":"Memorandum of Understanding mat der People’s Bank of China ",
+        "instruction":"Propose un titre de une pour ce contenu :\n\"Cette rentrée, des cours de portugais ont été pour la première fois introduits en précoce et en préscolaire pour les élèves dont c'est la langue maternelle C'est ce que vient de confirmer la porte-parole du ministère de l'Education. Il s'agit d'un projet-pilote dans le cycle 1 qui a été introduit dans 20 classes. L'objectif est de valoriser la langue maternelle des enfants et de les soutenir dans leur apprentissage de la langue. Ces cours de portugais ne concernent que les enfants parlant portugais. Des études psycho-linguistiques auraient montré qu'une base solide dans la langue maternelle était importante pour l'apprentissage des autres langues - dans ce cas, le luxembourgeois. Pour ce projet-pilote, le \"Service de la scolarisation des enfants étrangers\" du ministère de l'Education s'est associé au Consulat portugais. L'Uni Lëtzebuerg participe également au projet.\"",
+        "output":"Portugisesch-Coursen am Precoce an an der Spillschoul",
         "instruction_lang":"fr",
         "type":"article_to_title"
     },
     {
-        "instruction":"Trouve un titre engageant pour ce texte :\n\"Après l'appel de solidarité lancé par le pape, l'église du Luxembourg se prépare pour pouvoir venir en aide aux réfugiés. Le vicaire général Léon Wagener a précisé que le clergé est en train d'élaborer un programme d'aide aux réfugiés qui sera présenté prochainement à la population. Vu la situation extrême de mouvements migratoires vers l'Europe de l'Ouest, le pape avait lancé un appel dimanche dernier en demandant à toutes les communautés ecclésiastiques d'accueillir des familles de réfugiés. Le clergé au Grand-Duché veut bien entendu se mobiliser en s’engageant concrètement dans cette crise migratoire de grande envergure. Au cours des prochains jours, le vicaire général donnera des détails plus précis quant à l'organisation de l'aide qui sera mise en place. Dans le cadre de l'action \"Reach a Hand\", l'archevêque Jean-Claude Hollerich avait pris la décision d'héberger chez lui deux réfugiés de l'Erythrée.\"",
-        "output":"Kierch zu Lëtzebuerg schafft Flüchtlingsprogramm aus",
+        "instruction":"Résume ce contenu en un titre de presse :\n\"Aurélien Joachim assure la victoire à son équipe. En Belgique, Laurent Jans de Waasland Beveren a perdu 2:3 contre Courtrai, pour qui Maxime Chanot a pu marquer un but. Laurent Jans a été remplacé à la 78è minute, Chanot a joué tout le match. Dans la deuxième division belge, Aurélien Joachim a marqué pour son équipe White Star Bruxelles le but de la victoire (1:0) contre le Cercles Bruges.\"",
+        "output":"Jans a Chanot spille géinteneen - Chanot trëfft a wënnt",
         "instruction_lang":"fr",
         "type":"article_to_title"
     },
     {
-        "instruction":"Suggère un titre cohérent pour ce texte :\n\"Football: Le Racing Luxembourg a battu Differdange 1-0 lors du match en retard de la 4e journée de la BGL Ligue. Grâce à cette victoire, le Racing ne se trouve désormais qu'à un point du leader Grevenmacher. Après une première mi-temps décevante (0-0), c'est surtout l'équipe de Differdange qui est devenu plus offensive sous l'impulsion de l'attaquant Geoffrey Franzoni. Dans la 76 minute sa passe vers Omar Errafik a entrainé un tir spectaculaire...mais sur la barre transversale. C'est Ahmed Rani qui a marqué le seul but du match à la 88ème minute. Un but plutôt surprenant et pas vraiment mérité. Differdange a donc maintenant 4 points de retard par rapport au leader Grevenmacher, son adversaire de samedi.\"",
-        "output":"Football: De Racing klappt Déifferdeng mat 1-0",
+        "instruction":"Donne un bon titre pour l'article suivant :\n\"Et cela après qu'un dysfonctionnement des pompes à eau ait été constaté dans la zone non-nucléaire, a annoncé EDF. Selon Electricité de France, cela n'aurait aucune incidence sur la sécurité de la centrale ni sur l'environnement.\"",
+        "output":"Reakter 1 gouf en Dënschdeg vum Netz geholl",
         "instruction_lang":"fr",
         "type":"article_to_title"
     },
     {
-        "instruction":"Quel serait un bon titre pour ce passage de presse ?\n\"L'Institut National de Régulation insiste sur le fait qu'un client doit toujours s'informer sur l'offre qu'il s'apprête à contracter. Les tarifs en matière de télécommunication ont été plutôt à la hausse ces dernières années, mais l'utilisation de données aussi. C'est ce que constate l'Institut National de Régulation dans une étude. D'après l'ILR, selon la quantité de données que l'on souhaite utiliser en tant que consommateur, l'un ou l'autre opérateur peut être plus ou moins avantageux. Un point est donc très important au moment de se décider: s'informer auprès du fournisseur sur les détails des offres avant d'en contracter une.\"",
-        "output":"De Verbrauch vun Donnéeën ass staark geklommen",
+        "instruction":"Suggère un titre cohérent pour ce texte :\n\"À plusieurs reprises, les agents ont été appelés à intervenir pour mettre fin à des violences dans la nuit de vendredi à samedi. D'abord, deux hommes se sont bagarrés près de la gare de Diekirch. Un des deux a sorti une matraque pour menacer l'autre. Puis, peu avant 4h00 samedi matin, plusieurs individus agressifs se sont tabassés dans la rue de Hollerich à Luxembourg-Ville. Deux hommes ont été légèrement blessés, et l'un des deux à dû être hospitalisé. Une heure plus tard, enfin, encore deux autres ont été impliqués dans une altercation violente dans l'avenue de la Faïencerie. Un parmi eux a souffert de légères blessures.\"",
+        "output":"3 Mol huet d'Police misse wéinst Kläppereien agräifen",
         "instruction_lang":"fr",
         "type":"article_to_title"
     },
     {
-        "instruction":"Génère un titre pour illustrer cet extrait de presse :\n\"La Fédération Luxembourgeoise de Natation et de Sauvetage a dressé un constat accablant ce samedi lors son assemblée générale ordinaire. Une réunion qui s'est déroulée dans le calme, sans prise de parole. Dans son discours, le président de la FLNS Marco Stacchiotti est revenu sur la problématique du nombre insuffisant de piscines au Luxembourg. Il a précisé que de plus en plus d'enfants n'apprenaient pas à nager à cause de cette pénurie. Une situation préoccupante lorsque l'on sait qu'environ 27.000 personnes meurent noyées chaque année en Europe. La natation a relativement bien traversé la crise du coronavirus, alors que les autres disciplines sportives reprises au sein de la FLNS comme le water-polo, le sauvetage ou la natation synchronisée ont eu du mal à poursuivre leurs activités en raison des distanciations physiques en vigueur. Enfin, l'ancien nageur Bob Ulveling a fait son entrée au sein du conseil administratif de la FLNS.\"",
-        "output":"Ëmmer méi Kanner géifen net schwamme léieren, bedauert d'FLNS",
+        "instruction":"Résume cet article en une ligne de titre :\n\"La Croatie vient juste d'accéder au statut de membre de l'UE et déjà il y a des tensions parce que le pays refuse de respecter le mandat d'arrêt européen. La commissaire à la Justice de l'UE Viviane Reding tient pourtant à sa position initiale et exige une relation de plein droit avec la Croatie, sinon il y aurait des sanctions financières. Le délai pour la réponse de Zagreb expire vendredi minuit et il n'y aurait pas encore eu de réaction de Zagreb, indique le porte-parole de Viviane Reding. La Croatie est membre de l'UE depuis le 1 juillet.\"",
+        "output":"Reding: Kroatien soll sech u Regele vum EU-Haftbefehl halen",
         "instruction_lang":"fr",
         "type":"article_to_title"
     },
     {
-        "instruction":"Résume cet article en une ligne de titre :\n\"Le fait que la Grèce soit de retour sur les marchés financiers ne résout pas les problèmes économiques et sociaux des Grecs, souligne Juncker. Les conditions de vie des gens ne pourraient s'améliorer que si la dette d'Athènes était réduite dans un délai raisonnable, a estimé l'ancien président de l'eurogroupe dans l'édition du dimanche du \"Tagesspiegel\". Il affirme d'ailleurs que les mesures d'économies dans le secteur de la santé étaient une erreur. Selon médecins du monde, 3 millions de Grecs sont entretemps dépourvus d'une assurance de sécurité sociale.\"",
-        "output":"D'Problemer vu Griichenland sinn nach net geléist",
+        "instruction":"Rédige un titre accrocheur pour cet article :\n\"Tristes suites pour un accident grave qui s'était produit dans la nuit de samedi dernier entre Marnach et Hosingen. Cet accident avait fait 4 blessés, dont une femme qui avait été éjectée de la voiture et dont les jours étaient en danger. La femme de 28 ans est décédée lundi des suites de ses blessures. La police avait annoncé après l'accident que l'alcootest du conducteur de la voiture accidentée, était positif.\"",
+        "output":"Accident an der Nuecht op e Samschdeg: Fra stierft u Suitten",
         "instruction_lang":"fr",
         "type":"article_to_title"
     },
     {
-        "instruction":"Schreif eng kuerz Iwwerschrëft fir dësen Artikel:\n\"D'Regierung zu Riga hätt dëst decidéiert, fir illegal Awanderung aus dem Nopeschland z'evitéieren. Dat mellen déi lettesch Chaînë \"Leta\" an \"LSM\". Lettland grenzt wéi Litauen a Polen u Belarus. Virun allem ass d'Suerg ëm russesch Wagner-Söldner, déi am Belarus ënnerbruecht goufen, eng vun den Haaptsuerge vun dëse Länner.\"",
-        "output":"Lettland mécht e Grenziwwergang zu Belarus zou",
+        "instruction":"Gëff dësem Artikel eng markant Iwwerschrëft:\n\"D’Firma, déi dëst Joer bis ewell schonn iwwer 3 Milliarden € Ëmsaz konnt verbuchen, steet a Frankräich jo ferm an der Kritik. Dëst wéinst Mëssbrauchsfäll an hire Strukturen. Derbäi kommen zolidd Scholden. Aus Lëtzebuerger Siicht dierft et intressant sinn ze gesinn, wéi Orpea sech wäert opstellen. Zu Märel wäert nämlech hir éischt Struktur hei am Land geschwënn opmaachen.\"",
+        "output":"De franséischen Altersheembedreiwer wäert Transformatiounsplang virstellen",
         "instruction_lang":"lb",
         "type":"article_to_title"
     },
     {
-        "instruction":"Entwéckel eng kuerz a präzis Schlagzeil zu dësem Artikel:\n\"No bal 3 Stonnen Diskussiounen huet och eng grouss Majoritéit vun den 379 sozialisteschen Delegéierte fir de Koalitiounsaccord gestëmmt. Et gouf just 13 Nee-Stëmmen a 6 Enthalungen. Lo muss awer nach iwwer d'Posteverdeelen ofgestëmmt ginn.\"",
-        "output":"Och de roude GO fir den Accord!",
+        "instruction":"Gëff dësem Artikel eng markant Iwwerschrëft:\n\"Op der Plattform TikTok gëtt de Moment e Video vun engem Tornado zu \"Manach\" gedeelt. Eigentlech ass et awer e Video aus Tschechien aus dem Juni 2021. D'Beschreiwung \"Manach\" mam Lëtzebuerger Fändel an dem Datum vun e Freideg, déi um Video ( hei an hei ) ze gesinn ass, léisst dorop schléissen, dass de Video zu Lëtzebuerg gefilmt gouf. Doduerch, datt d'Duerf Maarnech am Norde vum Land anescht geschriwwe gëtt an et keng Meldunge vun de Rettungsdéngschter gouf, konnt een dovun ausgoen, datt de Video net um Freideg zu Lëtzebuerg gedréint gouf. Eng kuerz Recherche huet erginn, datt de Video schonn am Juni d'lescht Joer op YouTube ( hei ) publizéiert gouf. Op Youtube fënnt een e Video vun dräi Minutten, op deem en Tornado an Tschechien ze gesi soll sinn. Aus dësem Video gouf en Deel erausgeholl an als Fake-Tornado-Video zu Lëtzebuerg op TikTok gepost.\"",
+        "output":"Fake-Tornado-Video vu Lëtzebuerg an de soziale Medien",
         "instruction_lang":"lb",
         "type":"article_to_title"
     },
     {
-        "instruction":"Schreif eng kuerz Iwwerschrëft fir dësen Artikel:\n\"Dat huet d'BBC e Freideg den Owend matgedeelt. Dëst Joer hat d' Laureen fir Schweden de Eurovision Song Contest gewonnen. Wann d'nächst Joer den ESC a Schweden organiséiert gëtt, da wäert och Lëtzebuerg no iwwer 30 Joer nees mat dobäi sinn.\"",
-        "output":"162 Millioune Spectateuren hunn déi 67. Editioun gekuckt",
+        "instruction":"Wat kéint en Artikel wéi dësen fir eng Iwwerschrëft kréien?\n\"Dës 10.000 Aarbechtsplaze sollen an noer Zukunft ofgebaut ginn. Dat huet de CEO vu Meta Mark Zuckerberg matgedeelt. Schonn am November hat Meta 11.000 Mataarbechter weltwäit, also 13 Prozent vun hirem Personal, entlooss, elo sollen der nach bal genau esouvill dobäikommen. Weider wäert een och déi 5.000 Plazen, déi een nach besetze wollt, net ausschreiwen. Meta reagéiert domadder op déi schlecht Zuele vum leschte Joer, wou de Revenu op 116,6 Milliarden Dollar gefall war. Zanter datt d'Firma 2021 un d'Bourse gaangen ass, waren d'Revenue bis 2021 inclus all Joer just geklommen.\"",
+        "output":"Meta annoncéiert iwwer 10.000 weider Plazen ze sträichen",
         "instruction_lang":"lb",
         "type":"article_to_title"
     },
     {
-        "instruction":"Fann eng aussokräfteg Schlagzeil fir dësen Artikel:\n\"Zu Köln huet e Samschdeg déi gréissten Ausstellung fir Computerspiller, déi et op der Welt gëtt, hir Dieren erëm zougemaach. An de leschten Deeg si méi wéi 350.000 Visiteuren do passéiert. Et goufen iwwer 900 Exposanten, e Plus vu 5 Prozent am Verglach mam leschte Joer.\"",
-        "output":"D'Gamescom mécht hir Dieren nees zou",
+        "instruction":"Denk un eng passend Schlagzeil fir dëse Bericht:\n\"Fënnef Méint no senger Ouverture ass den neie Prisong bei Suessem um Uerschterhaff gutt beluecht: aktuell sinn do 238 Leit an Untersuchungshaft. Dat ass awer nach wäit ënnert der maximaler Capacitéit, déi bei 400 Prisonéier läit. Parallel sinn awer och nach ëmmer eng 50 Fraen a Männer zu Schraasseg an Untersuchungshaft. Bis ewell hunn d'Untersuchungsriichter nach net dervu gebrauch gemaach, fir eng Persoun, déi an Untersuchungshaft ass, mat enger Foussfessel iwwerwaachen ze loossen. Firwat net op deen Artikel vum Code de procedure pénale zeréckgegraff gëtt, kann d'Justizministesch net soen, well dës Decisioun exklusiv vun de Justizautoritéite muss geholl ginn. Aner alternativ Methoden zu der Untersuchungshaft sinn e Kontaktverbuet, d'Verbuet, d'Land ze verloossen, oder och en Traitement unzefänken a sech bei der Police ze presentéieren. Dës Prezisioun gëtt déi Gréng Ministesch Sam Tanson op eng entspriechend parlamentaresch Fro vum CSV-Trio Mosar, Gloden a Roth iwwer de Bracelet électronique.\"",
+        "output":"Keng Foussfessele fir Prisonéier an Untersuchungshaft",
         "instruction_lang":"lb",
         "type":"article_to_title"
     },
     {
-        "instruction":"Generéier en Titel passend zu dësem Text:\n\"Géint 1 Auer en Dënschdeg de Moien ass et an der Industriezon Wolser tëscht Beetebuerg an Diddeleng zu engem uergen Aarbechtsaccident komm. Wéi d'Police mellt, gouf hei eng Persoun vun engem Zuch erfaasst a schwéier blesséiert. Si gouf op der Plaz vum Noutdokter versuergt a koum duerno an d'Spidol. Op Uerder vum Parquet war de Miess- an Erkennungsdéngscht vun der Police judiciaire op der Plaz.\"",
-        "output":"Eng Persoun vun engem Zuch erfaasst",
+        "instruction":"Gëff dësem Text eng schlagkräfteg Iwwerschrëft:\n\"Déi Jonk, déi an den iwwerfëllte Lagere wieren, bräichte Schutz. En Zäitraum oder eng konkret Zuel ass net genannt ginn. De Lëtzebuerger Ausseminister Jean Asselborn hat proposéiert, datt all EU-Land pro hallef Millioun Awunner 10 mannerjähreg Flüchtlingen sollt ophuelen. Lëtzebuerg wäert dat och maachen, sot den Ausseminister virun e puer Deeg.\"",
+        "output":"Koalitioun huet sech drop gëeenegt, jonk Flüchtlingen aus Griicheland opzehuelen",
         "instruction_lang":"lb",
         "type":"article_to_title"
     },
     {
-        "instruction":"Wéi eng géifs du eng Iwwerschrëft fir dësen Artikel proposéieren?\n\"E Freideg war d'Claire Faber beim Condor Good Friday Track Meeting zu London op der Pist am Asaz. No enger gudder Course am Scratch, wou et déi 2. Plaz ginn ass, huet d’Claire Faber d’Course vun der Eliminatioun an de Sand gesat. An der Punkte-Course huet d’Lëtzebuergerin sech mat enger 2. Plaz zeréckkaf, fir um Enn awer eng gutt 5. Plaz erauszefueren.\"",
-        "output":"Claire Faber mat der 5. Plaz am General",
+        "instruction":"Kreativ Iwwerschrëft fir dësen Artikel gesicht:\n\"E Méindeg den Owend hat e Mann an der Rue Lentz d'Kontroll iwwert säin E-Scooter verluer. Hien ass doropshi gefall a gouf beim Accident schwéier blesséiert. Hie gouf op der Plaz versuergt a koum fir déi weider Behandlung an d'Spidol. Bei enger Kontroll vum Gefier huet sech erausgestallt, dass den E-Scooter weder ugemellt nach verséchert war. D'Beamte vun der Police hunn e Rapport geschriwwen.\"",
+        "output":"Mann bei Accident mat Scooter schwéier blesséiert",
         "instruction_lang":"lb",
         "type":"article_to_title"
     },
     {
-        "instruction":"Schreif eng kompakt Iwwerschrëft fir dësen Text:\n\"Mat 20.903 neien Infektiounen huet Indien en neien Héchstwäert areecht. An de leschte 24 Stonne sinn donieft 379 Mënsche gestuerwen. Obschonn d'Chiffere klammen huet den indesche Kulturministère decidéiert d'Monumenter am Land erëm fir de Public op ze maachen, dorënner zum Beispill den Taj Mahal.\"",
-        "output":"Infektioune klammen an awer ginn touristesch Attraktiounen nees op",
+        "instruction":"Wéi géifs du dësen Artikel iwwerschrëften?\n\"Indien wëllt d'Zuel vun den Impfungen am Juli an August op zéng Millioune pro Dag erhéijen. Dëst wär eng Verdräifachung. Dat huet d'Regierung an Aussiicht gestallt, déi wéinst dem luese Start vun der Impfcampagne an deem vu Corona staark betraffene Land an d'Kritik gerode war. E Méindeg goufen den offiziellen Informatiounen knapp 2,8 Milliounen Impfdosisse gesprëtzt. Vun den 1,3 Milliarden Inder sinn der antëscht knapp 45 Millioune vollstänneg immuniséiert. Knapp 332.000 Persoune sinn am Zesummenhang mam Coronavirus gestuerwen, iwwer 28 Milliounen Infektioune goufe bis ewell registréiert.\"",
+        "output":"Indien plangt vum Juli u mat 10 Milliounen Impfdosisse pro Dag",
         "instruction_lang":"lb",
         "type":"article_to_title"
     },
     {
-        "instruction":"Wéi géif eng gutt Schlagzeil fir dësen Text ausgesinn?\n\"Vun e Mëttwoch un ass op der A7 d'Testphas eriwwer, ma och heivir an der Belsch ginn et nei Radaren. Gutt oppassen, muss een an der Wallonie bei eise belschen Noperen. Do blëtze vun e Mëttwoch un 12 nei Radaren, ouni datt et eng gewëssen Toleranzgrenz gëtt. Et ginn zwee där Radare pro Provënz, plus zwee Stéck am Arrondissement Eupen.\"",
-        "output":"Eis belsch Noperen hunn 12 nei Radaren, mat 0 Toleranz",
+        "instruction":"Wat wär eng opfälleg Iwwerschrëft fir dëse Bericht?\n\"Dat huet eng Etüd vun der Londoner Hygiènes- an Tropemedezinhéichschoul erginn. \"Dat strengsten Interventiounszenario mam häertste Lockdown a ganz England an zoue Schoulen am Januar wéi och zwou Milliounen Impfunge pro Woch ass den eenzegen Zenario, deen déi maximal Belaaschtung vun den Intensivstatiounen ënnert den Niveau vun der éischter Well dréckt\", heescht et an der Etüd. Ouni groussflächeg Impfcampagnen kéinten d'Fäll, Spidolsopenthalter, Patienten op den Intensivstatiounen an Doudesfäll am Joer 2021 déi am Joer 2020 iwwertreffen.\"",
+        "output":"Groussbritannien misst 2 Millioune Mënsche pro Woch impfen",
         "instruction_lang":"lb",
         "type":"article_to_title"
     },
     {
-        "instruction":"Fann eng gutt Iwwerschrëft fir dësen Text:\n\"Eleng en Deel vum \"Union Jack\"-Fändel vun der \"HMS Victory\" soll geschat fir 113.000 Euro versteet ginn. D'Séischluecht vun Trafalgar aus dem Joer 1805 gëllt als eng vun de gréisste militäresche Victoiren an der britescher Geschicht. Elo ginn Géigestänn, déi mam Kommandant vun der britescher Flott Admiral Nelson a Verbindung bruecht ginn, versteet. Nieft engem Deel vum Fändel vum Flaggschëff vum Admiral Nelson, sollen och Libesbréiwer vum Admiral a senger Maîtresse Lady Hamilton, wéi och eng Këscht, an där den Nelson säi Grog verstoppt hat, ënnert den Hummer kommen.\"",
-        "output":"Reschter vun der Séischluecht vun Trafalgar gi versteet",
+        "instruction":"Erstell eng passend Iwwerschrëft fir dësen Artikel:\n\"Dëst ass den éischte gréisseren Ausbroch vun där Variant an Dänemark. Bei den Infizéierten handelt et sech virun allem ëm Personal a Gäscht aus engem Restaurant an der Géigend vu Nordsjaelland, nërdlech vu Kopenhagen.\"",
+        "output":"50 Fäll vu \"mexikanescher\" Mutatioun entdeckt",
         "instruction_lang":"lb",
         "type":"article_to_title"
     },
     {
-        "instruction":"Kenns du eng flott Iwwerschrëft fir dësen Artikel?\n\"Nodeems déi russesch Arméi de Militärfluchhafe Antonov am Weste vu Kiew eruewert hunn, sollen elo Fallschiermsprénger hei gelant sinn. Russland kéint elo dem Pentagon no versichen, fir d'Kontroll iwwert déi ukrainesch Haaptstad un sech ze rappen.\"",
-        "output":"Russesche Fallschiermsprénger landen um Fluchhafe bei Kiew",
+        "instruction":"Schreif eng kompakt Iwwerschrëft fir dësen Text:\n\"Si heesche Jana Bahrich, Denis Schumacher a Jeff Hennico a sinn zesummen d'Band \"Francis of Delirium\". Am Ganze sinn déi jonk Museker 40 Deeg laang duerch Nordamerika gezunn, hunn do lénks a riets Concerte gespillt an nei Fans bäikritt.\"",
+        "output":"On Tour duerch d'USA mat der Lëtzebuerger Rock-Band",
         "instruction_lang":"lb",
         "type":"article_to_title"
     },
     {
-        "instruction":"Schreibe diesen umgangssprachlichen Satz so um dass er einfacher zu verstehen ist: \"Hie leeft ëmmer am T-Shirt duerch d'Géigend.\"",
-        "output":"Hien huet en T-Shirt un, egal wou en sech ophält.",
+        "instruction":"Schreibe den folgenden Satz in klarer und einfacher Sprache: \"Dee Kranke steet scho mat engem Fouss am Graf.\"",
+        "output":"Dee Kranke lieft net méi laang.",
         "instruction_lang":"de",
         "type":"colloq_to_simple"
     },
     {
-        "instruction":"Schreibe diesen umgangssprachlichen Satz so um dass er einfacher zu verstehen ist: \"Elo ass et hallwer eelef, an hie läit nach ëmmer a sengem Bett ze ronken.\"",
-        "output":"Elo ass et hallwer eelef, an hie läit nach ëmmer a sengem Bett déif ze schlofen.",
+        "instruction":"Mache diesen Satz aus der Umgangssprache leichter zugänglich: \"De Brigang sëtzt elo bei Waasser a Brout.\"",
+        "output":"De Brigang ass elo am Prisong.",
         "instruction_lang":"de",
         "type":"colloq_to_simple"
     },
     {
-        "instruction":"Schreibe diesen umgangssprachlichen Satz so um dass er einfacher zu verstehen ist: \"Dee Mann ass een ewéi e Kleederschaf!\"",
-        "output":"Dee Mann ass grouss a kräfteg.",
+        "instruction":"Formuliere den umgangssprachlichen Ausdruck klarer und verständlicher: \"Wann d'Chargë verdeelt ginn, pickt hien sech gären d'Roséngen aus dem Kuch.\"",
+        "output":"Wann d'Chargë verdeelt ginn, sicht hien sech gären déi agreabelst eraus.",
         "instruction_lang":"de",
         "type":"colloq_to_simple"
     },
     {
-        "instruction":"Schreibe diesen umgangssprachlichen Satz so um dass er einfacher zu verstehen ist: \"Da stees de do mam Fanger am Mond.\"",
-        "output":"Da stees de do an du weess net, wéi s de solls reagéieren.",
+        "instruction":"Fasse den Satz in einer leichter verständlichen Weise zusammen: \"Ech hunn eng mam Hummer.\"",
+        "output":"Ech hu keng Energie méi.",
         "instruction_lang":"de",
         "type":"colloq_to_simple"
     },
     {
-        "instruction":"Schreibe diesen umgangssprachlichen Satz so um dass er einfacher zu verstehen ist: \"Ech hunn es bis uewenhi mat dengem Gesouers.\"",
-        "output":"Ech sinn denges Gesouers sat.",
+        "instruction":"Fasse den Satz in einer leichter verständlichen Weise zusammen: \"Hal op, eng Schëpp ze schneiden!\"",
+        "output":"Hal op, esou motzeg ze kucken!",
         "instruction_lang":"de",
         "type":"colloq_to_simple"
     },
     {
-        "instruction":"Schreibe diesen umgangssprachlichen Satz so um dass er einfacher zu verstehen ist: \"Bei deem Handel kanns de roueg zougräifen, dat ass jo bal geschenkt!\"",
-        "output":"Bei deem Handel kanns de roueg zougräifen, dat ass en extreem bëllege Präis.",
+        "instruction":"Mache diesen Satz aus der Umgangssprache leichter zugänglich: \"Domat hues du dech an d'eegent Fleesch geschnidden.\"",
+        "output":"Domat hues du dir selwer geschuet.",
         "instruction_lang":"de",
         "type":"colloq_to_simple"
     },
     {
-        "instruction":"Schreibe diesen umgangssprachlichen Satz so um dass er einfacher zu verstehen ist: \"D'Eltere waren net frou, wéi hir Duechter de Schleier geholl huet.\"",
-        "output":"D'Eltere waren net frou, wéi hir Duechter an d'Klouschter gaangen ass.",
+        "instruction":"Mach diesen alltäglichen Satz klarer und einfacher: \"Hie schwätzt ewéi e Buch ouni Deckelen.\"",
+        "output":"Hie schwätzt, ouni ze iwwerleeën.",
         "instruction_lang":"de",
         "type":"colloq_to_simple"
     },
     {
-        "instruction":"Schreibe diesen umgangssprachlichen Satz so um dass er einfacher zu verstehen ist: \"D'Ännerungen am Rapport si just Kosmeetik.\"",
-        "output":"D'Ännerungen am Rapport sinn onwichteg.",
+        "instruction":"Mache aus diesem umgangssprachlichen Satz eine leicht verständliche Version: \"Du bass mir e Räätsel!\"",
+        "output":"Du bass schwéier ze duerchkucken.",
         "instruction_lang":"de",
         "type":"colloq_to_simple"
     },
     {
-        "instruction":"Schreibe diesen umgangssprachlichen Satz so um dass er einfacher zu verstehen ist: \"Nëmmen d'Cheffin ka sech et leeschten, ze spéit op d'Aarbecht ze kommen.\"",
-        "output":"Nëmmen d'Cheffin ka sech et erlaben, ze spéit op d'Aarbecht ze kommen!",
+        "instruction":"Mach diesen lockeren Satz verständlicher: \"Hien hat gemengt, e kréich eppes fir näischt, mee do hat en sech geschnidden.\"",
+        "output":"Hien hat gemengt, e kréich eppes fir näischt, mee do hat en sech geiert.",
         "instruction_lang":"de",
         "type":"colloq_to_simple"
     },
     {
-        "instruction":"Schreibe diesen umgangssprachlichen Satz so um dass er einfacher zu verstehen ist: \"Mir hu scho vill un eist Haus gehaangen!\"",
-        "output":"Mir hu scho vill Sue fir den Ënnerhalt vun eisem Haus ewechginn.",
+        "instruction":"Schreibe den folgenden Satz in klarer und einfacher Sprache: \"Hien huet mam Liewen ofgeschloss.\"",
+        "output":"Hie wëllt net méi liewen.",
         "instruction_lang":"de",
         "type":"colloq_to_simple"
     },
     {
-        "instruction":"Rephrase the following colloquial sentence to make it easier to understand: \"Wéi ech dat gesot hunn, huet hien d'Faarf changéiert.\"",
-        "output":"Wéi ech dat gesot hunn, ass hie bleech ginn.",
+        "instruction":"Break down this sentence into simpler terms: \"Wien op d'Kiermes geet, deem seng Plaz vergeet!\"",
+        "output":"Wie vu senger Plaz opsteet, muss dermat rechnen, datt en anere sech drop setzt.",
         "instruction_lang":"en",
         "type":"colloq_to_simple"
     },
     {
-        "instruction":"Rephrase the following colloquial sentence to make it easier to understand: \"Setz dech op deng véier Buschtawen!\"",
-        "output":"Setz dech op däin Hënner!",
+        "instruction":"Restate this colloquial sentence using simpler words: \"Et ass schwéier, an deem Secteur Fouss ze faassen.\"",
+        "output":"Et ass schwéier, sech an deem Secteur ze behaapten.",
         "instruction_lang":"en",
         "type":"colloq_to_simple"
     },
     {
-        "instruction":"Rephrase the following colloquial sentence to make it easier to understand: \"Zënter hatt mech hannergaangen huet, hunn ech et ferm gelueden.\"",
-        "output":"Zënter hatt mech hannergaangen huet, sinn ech déck rose mat em.",
+        "instruction":"Simplify this informal sentence for better understanding: \"Mäi fréiere Klassekomerod verdéngt säi Brout als Museker.\"",
+        "output":"Mäi fréiere Klassekomerod verdéngt säi Liewensënnerhalt als Museker.",
         "instruction_lang":"en",
         "type":"colloq_to_simple"
     },
     {
-        "instruction":"Rephrase the following colloquial sentence to make it easier to understand: \"Eis Hëllef am Stot ass fläisseg ewéi eng Bei.\"",
-        "output":"Eis Hëllef am Stot ass ganz fläisseg.",
+        "instruction":"Simplify the following casual sentence so it's easier to grasp: \"Hien huet (richteg) Schëffer un de Féiss.\"",
+        "output":"Hien huet ganz grouss Schong.",
         "instruction_lang":"en",
         "type":"colloq_to_simple"
     },
     {
-        "instruction":"Rephrase the following colloquial sentence to make it easier to understand: \"Hien huet kee Kand a kee Kënn!\"",
-        "output":"Hie brauch keng Verantwortung ze iwwerhuelen.",
+        "instruction":"Paraphrase this sentence using simpler language: \"Du méchs aus all Méck en Elefant!\"",
+        "output":"Du reegs dech iwwer all Klengegkeet op.",
         "instruction_lang":"en",
         "type":"colloq_to_simple"
     },
     {
-        "instruction":"Rephrase the following colloquial sentence to make it easier to understand: \"Ech krut et auszedrénken, datt hie seng Aarbecht net gemaach hat.\"",
-        "output":"Ech krut d'Konsequenzen dervun ze droen, datt hie seng Aarbecht net gemaach hat.",
+        "instruction":"Change the following sentence into something more straightforward: \"Hatt séngt ewéi eng Nuechtegailchen.\"",
+        "output":"Hatt ka ganz schéi sangen.",
         "instruction_lang":"en",
         "type":"colloq_to_simple"
     },
     {
-        "instruction":"Rephrase the following colloquial sentence to make it easier to understand: \"Déi schrecklech Nouvelle ass mir duerch Muerch a Schank gaangen.\"",
-        "output":"Déi schrecklech Nouvelle huet mech déif ergraff.",
+        "instruction":"Turn this laid-back sentence into plain language: \"Meng Schreifmaschinn ass mer un d'Häerz gewuess.\"",
+        "output":"Ech kéint nëmme schwéier op meng Schreifmaschinn verzichten.",
         "instruction_lang":"en",
         "type":"colloq_to_simple"
     },
     {
-        "instruction":"Rephrase the following colloquial sentence to make it easier to understand: \"Ech muss mech operéiere loossen, do ass bei Gott keng Gnod.\"",
-        "output":"Ech muss mech operéiere loossen, do kommen ech net derlaanscht.",
+        "instruction":"Change the following sentence into something more straightforward: \"Am Däischtere sinn eis zwou gelunge Gestalten entgéintkomm.\"",
+        "output":"Am Däischtere sinn eis zwou gelunge Persounen entgéintkomm.",
         "instruction_lang":"en",
         "type":"colloq_to_simple"
     },
     {
-        "instruction":"Rephrase the following colloquial sentence to make it easier to understand: \"Wéi de Bouf esou frech geäntwert huet, ass mir d'Gedold gerass.\"",
-        "output":"Wéi de Bouf esou frech geäntwert huet, hunn ech definitiv d'Gedold verluer.",
+        "instruction":"Express this casual sentence in a more understandable way: \"Eise Chef ass séier um héije Päerd.\"",
+        "output":"Eise Chef gëtt séier rosen.",
         "instruction_lang":"en",
         "type":"colloq_to_simple"
     },
     {
-        "instruction":"Rephrase the following colloquial sentence to make it easier to understand: \"Iess den Teller net mat!\"",
-        "output":"Seet een zu engem, dee gurmangseg ësst.",
+        "instruction":"Make this conversational sentence easier to understand: \"Maach de Geck mat dengen ale Schong!\"",
+        "output":"Du hues all Ursaach, fir de Geck mat dir selwer ze maachen amplaz mat mir!",
         "instruction_lang":"en",
         "type":"colloq_to_simple"
     },
     {
-        "instruction":"Paraphrase cette phrase colloquiale pour la simplifier: \"Déi laang riicht Strooss ass eng richteg Rennstreck.\"",
-        "output":"Vill Leit fuere vill ze séier op där laanger riichter Strooss.",
+        "instruction":"Rends cette phrase informelle plus facile à saisir : \"Muer de Moie ginn ech an d'Analys.\"",
+        "output":"Muer de Moie ginn ech an d'Bluttanalys.",
         "instruction_lang":"fr",
         "type":"colloq_to_simple"
     },
     {
-        "instruction":"Paraphrase cette phrase colloquiale pour la simplifier: \"An dëser Affär ass nach alles op!\"",
-        "output":"An dëser Affär ass nach näischt decidéiert.",
+        "instruction":"Exprime cette phrase de manière plus compréhensible : \"Meng Mamm kënnt vum Duerf.\"",
+        "output":"Meng Mamm ass um Land opgewuess.",
         "instruction_lang":"fr",
         "type":"colloq_to_simple"
     },
     {
-        "instruction":"Paraphrase cette phrase colloquiale pour la simplifier: \"An der Medezin si mir eisen Nopeschlänner kee Schrëtt viraus.\"",
-        "output":"An der Medezin si mir net méi avancéiert ewéi eis Nopeschlänner.",
+        "instruction":"Transforme cette phrase familière en une version plus claire : \"D'Schüler waren haut all des Däiwels.\"",
+        "output":"D'Schüler waren haut all immens opgedréit.",
         "instruction_lang":"fr",
         "type":"colloq_to_simple"
     },
     {
-        "instruction":"Paraphrase cette phrase colloquiale pour la simplifier: \"Du mengs, du misst em hëllefen!\"",
-        "output":"Hien ass an allem ze lues.",
+        "instruction":"Simplifie le sens de cette phrase courante : \"Ech hunn no der Feier alles duebel gesinn.\"",
+        "output":"Ech hat op der Feier ze vill Alkohol gedronk.",
         "instruction_lang":"fr",
         "type":"colloq_to_simple"
     },
     {
-        "instruction":"Paraphrase cette phrase colloquiale pour la simplifier: \"De Buedem an der Kiche war ewéi geleckt!\"",
-        "output":"De Buedem an der Kiche war ganz propper.",
+        "instruction":"Réécris cette phrase pour la rendre plus claire et compréhensible : \"Mat sengen domme Bemierkungen huet hien déi gutt Ambiance vergëft.\"",
+        "output":"Mat sengen domme Bemierkungen huet hien déi gutt Ambiance verduerwen.",
         "instruction_lang":"fr",
         "type":"colloq_to_simple"
     },
     {
-        "instruction":"Paraphrase cette phrase colloquiale pour la simplifier: \"Hien hat eng ganz Kréibänk u senger Uniform ugespéngelt.\"",
-        "output":"Hien hat eng Abberzuel Uerden u senger Uniform ugespéngelt.",
+        "instruction":"Reformule cette phrase en langage simple : \"Eise Chef ass séier um héije Päerd.\"",
+        "output":"Eise Chef gëtt séier rosen.",
         "instruction_lang":"fr",
         "type":"colloq_to_simple"
     },
     {
-        "instruction":"Paraphrase cette phrase colloquiale pour la simplifier: \"Ech hunn dat gemaach, ouni un eppes Béises ze denken.\"",
-        "output":"Ech hunn dat ouni béise Wëlle gemaach.",
+        "instruction":"Rends cette phrase plus facile à lire et à comprendre : \"D'Gléck geet dem Soff no.\"",
+        "output":"Leit, déi voll sinn, hunn dacks Gléck.",
         "instruction_lang":"fr",
         "type":"colloq_to_simple"
     },
     {
-        "instruction":"Paraphrase cette phrase colloquiale pour la simplifier: \"Hien huet e Liewen ewéi en Hond ouni Fléi.\"",
-        "output":"Hie féiert e Liewen ouni Suergen.",
+        "instruction":"Rends cette phrase informelle plus facile à saisir : \"Verbrenn der d'Fangeren net dorun!\"",
+        "output":"Schuet der net selwer domat.",
         "instruction_lang":"fr",
         "type":"colloq_to_simple"
     },
     {
-        "instruction":"Paraphrase cette phrase colloquiale pour la simplifier: \"Ech kann d'Sue fir e Vëlo net aus engem Stee schloen.\"",
-        "output":"Ech kann d'Sue fir e Vëlo net erbäizauberen.",
+        "instruction":"Rends cette phrase plus facile à lire et à comprendre : \"Ass dat dee faméise Kolleeg, vun deem s de ëmmer schwätz?\"",
+        "output":"Ass dat deen interessante Kolleeg, vun deem s de ëmmer schwätz?",
         "instruction_lang":"fr",
         "type":"colloq_to_simple"
     },
     {
-        "instruction":"Paraphrase cette phrase colloquiale pour la simplifier: \"Wann d'Kand am Pëtz läit, kënnt en Deckel drop.\"",
-        "output":"Et gëtt dacks eréischt reagéiert, wann et ze spéit ass.",
+        "instruction":"Formule autrement cette phrase familière pour en faciliter la compréhension : \"Ech kräische mengem Auto keng Tréin no.\"",
+        "output":"Ech hat nëmme Misär mat mengem Auto.",
         "instruction_lang":"fr",
         "type":"colloq_to_simple"
     },
     {
-        "instruction":"Schreif desen emgangssprochlechen Saz sou em dass en mei einfach ze verstoen ass: \"De Stiermer huet de Ball äiskal eragesat.\"",
-        "output":"De Stiermer huet de Ball äiskal an de Gol geschoss.",
+        "instruction":"Schreif de follgende Saz esou ëm, datt e méi verständlech ass: \"Looss mech emol zu Otem kommen!\"",
+        "output":"Vergonn mer emol eng kleng Paus!",
         "instruction_lang":"lb",
         "type":"colloq_to_simple"
     },
     {
-        "instruction":"Schreif desen emgangssprochlechen Saz sou em dass en mei einfach ze verstoen ass: \"Déi Saach kritt kee Stullgang.\"",
-        "output":"Déi Saach geet net richteg virun.",
+        "instruction":"Formuléier de follgende Saz em fir besser Verständlechkeet: \"Zu gudder Lescht hu mer dach nach en Zëmmer fonnt.\"",
+        "output":"Schlussendlech hu mer dach nach en Zëmmer fonnt.",
         "instruction_lang":"lb",
         "type":"colloq_to_simple"
     },
     {
-        "instruction":"Schreif desen emgangssprochlechen Saz sou em dass en mei einfach ze verstoen ass: \"Bass de der sécher, datt deng Argumenter d'Strooss halen?\"",
-        "output":"Bass de der sécher, datt deng Argumenter gutt sinn?",
+        "instruction":"Iwwersetz de follgende Saz an einfach Wierder: \"Hien ass voll ewéi de Männchen am Liicht!\"",
+        "output":"Hien huet ze vill Alkohol gedronk.",
         "instruction_lang":"lb",
         "type":"colloq_to_simple"
     },
     {
-        "instruction":"Schreif desen emgangssprochlechen Saz sou em dass en mei einfach ze verstoen ass: \"Hien huet e Knuet an der Leitung.\"",
-        "output":"Hie versteet net direkt, wat gemengt ass.",
+        "instruction":"Iwwerschaff de follgende Saz fir e méi verständlech ze maachen: \"De Kaffi an der Kantin ass mir ze dënn.\"",
+        "output":"De Kaffi an der Kantin ass mir net staark genuch.",
         "instruction_lang":"lb",
         "type":"colloq_to_simple"
     },
     {
-        "instruction":"Schreif desen emgangssprochlechen Saz sou em dass en mei einfach ze verstoen ass: \"Dee Sänger huet Feier an der Box!\"",
-        "output":"Dee Sänger ass e feierege Kärel.",
+        "instruction":"Iwwerschaff de follgende Saz fir e méi verständlech ze maachen: \"D'Häerz huet mer gegluckst, wéi ech de Kuch gesinn hunn.\"",
+        "output":"Ech war begeeschtert, wéi ech de Kuch gesinn hunn.",
         "instruction_lang":"lb",
         "type":"colloq_to_simple"
     },
     {
-        "instruction":"Schreif desen emgangssprochlechen Saz sou em dass en mei einfach ze verstoen ass: \"De Schwéierpapp ass op der Hochzäit aus der Roll gefall.\"",
-        "output":"De Schwéierpapp huet sech op der Hochzäit derniewentbeholl.",
+        "instruction":"Formuléier de follgende Saz fir besser Verständlechkeet ëm: \"Hie léisst keen a seng Kaarte kucken.\"",
+        "output":"Hie verstoppt seng Absichte virun deenen anere Leit.",
         "instruction_lang":"lb",
         "type":"colloq_to_simple"
     },
     {
-        "instruction":"Schreif desen emgangssprochlechen Saz sou em dass en mei einfach ze verstoen ass: \"Mat deem Kärel ass net gutt Kiischten iessen!\"",
-        "output":"Et ass net einfach, mat deem Kärel eens ze ginn.",
+        "instruction":"Maach dass de follgende Saz méi einfach ze verstoen ass: \"Do hat ech nach ni de Bauch wéi.\"",
+        "output":"Do war ech nach ni.",
         "instruction_lang":"lb",
         "type":"colloq_to_simple"
     },
     {
-        "instruction":"Schreif desen emgangssprochlechen Saz sou em dass en mei einfach ze verstoen ass: \"Dee Kärel huet kee Soupçon Verstand.\"",
-        "output":"Dee Kärel huet guer kee Verstand.",
+        "instruction":"Maach de follgende Saz méi kloer fir jiddereen: \"Hie steet do ewéi den Ochs virum Bierg.\"",
+        "output":"Hie weess net méi, wat e soll maachen.",
         "instruction_lang":"lb",
         "type":"colloq_to_simple"
     },
     {
-        "instruction":"Schreif desen emgangssprochlechen Saz sou em dass en mei einfach ze verstoen ass: \"De Schreck vun der Explosioun souz de Leit nach laang an de Knachen.\"",
-        "output":"De Schreck vun der Explosioun ass de Leit nach laang nogaangen.",
+        "instruction":"Schreif de follgende Saz an enger méi kloerer Versioun: \"Du gees mat Scheiklappen duerch d'Liewen.\"",
+        "output":"Du wëlls d'Realitéit net gesinn.",
         "instruction_lang":"lb",
         "type":"colloq_to_simple"
     },
     {
-        "instruction":"Schreif desen emgangssprochlechen Saz sou em dass en mei einfach ze verstoen ass: \"Bleif mer aus dem Kachdëppen!\"",
-        "output":"Hal op ze kucken, wat ech kachen!",
+        "instruction":"Vereinfach de follgende Saz: \"Den Arbitter huet eng Spillerin an d'Vestiäre geschéckt.\"",
+        "output":"Den Arbitter huet enger Spillerin d'Rout Kaart gewisen.",
         "instruction_lang":"lb",
         "type":"colloq_to_simple"
     },
     {
-        "instruction":"Verwende „Zäit“ in einem Satz – das Wort steht im Luxemburgischen für \"Zeit\".",
-        "output":"Et brauch seng Zäit, bis d'Wonn geheelt ass.",
+        "instruction":"Finde einen Satz, der zeigt, wie man „këddeleg“ (Luxemburgisch für \"kitzelig\") anwenden kann.",
+        "output":"Ech sinn absënns këddeleg ënner de Féiss.",
         "instruction_lang":"de",
         "type":"example_sent"
     },
     {
-        "instruction":"Bilde einen Satz, der „Zouleitung“ enthält – ein luxemburgisches Wort für \"Zuleitung\".",
-        "output":"Fir datt d'Waasserauer kann ersat ginn, muss d'Zouleitung ofgespaart ginn.",
+        "instruction":"Nutze das Wort „Wieder“ in einem Satz – es ist Luxemburgisch und bedeutet \"Wetter\".",
+        "output":"D'Wieder huet sech laang gehalen, dës Nuecht schléit et ëm.",
         "instruction_lang":"de",
         "type":"example_sent"
     },
     {
-        "instruction":"Bilde einen Satz, der „Kolben“ enthält – ein luxemburgisches Wort für \"Kolben\" oder \"Hubkolben\".",
-        "output":"Mir hunn déi viischt lénks Bremszaang vum Auto misse komplett auserneenhuelen, fir d'Kolben ze deblockéieren.",
+        "instruction":"Schreibe einen Satz mit dem luxemburgischen Wort „draschwätzen“, das \"hineinreden\" bedeutet.",
+        "output":"Firwat muss de engem ëmmer draschwätzen?",
         "instruction_lang":"de",
         "type":"example_sent"
     },
     {
-        "instruction":"Formuliere einen Satz, in dem das Wort „Adventskalenner“ vorkommt – es steht für \"Adventskalender\".",
-        "output":"Wat ass wuel hanner där leschter Dierche vum Adventskalenner verstoppt?",
+        "instruction":"Schreibe einen Satz mit dem luxemburgischen Wort „Geess“, das \"Ziege\" oder \"Zicke\" bedeutet.",
+        "output":"Déi Geess soll sech ëm hir eege Problemer këmmeren an déi aner Leit mat Rou loossen!",
         "instruction_lang":"de",
         "type":"example_sent"
     },
     {
-        "instruction":"Schreibe einen Satz mit „Verkaf“, ein luxemburgischer Ausdruck für \"zum Verkauf\".",
-        "output":"Dat Buch ass net méi am Verkaf.",
+        "instruction":"Erstelle einen Satz, der zeigt, wie man „Totalitéit“ (übersetzt: \"Gesamtheit\") verwendet.",
+        "output":"D'Parteien hunn dem Projet a senger Totalitéit zougestëmmt.",
         "instruction_lang":"de",
         "type":"example_sent"
     },
     {
-        "instruction":"Schreibe einen Satz mit dem luxemburgischen Wort „Dollar“, das \"Dollar\" bedeutet.",
-        "output":"Ënner anerem gëtt an Amerika, an Australien an a Kanada mat Dollar bezuelt.",
+        "instruction":"Finde einen Satz, der zeigt, wie man „Päerd“ (Luxemburgisch für \"Pferd\") anwenden kann.",
+        "output":"Hien ass dat bescht Päerd am Stall.",
         "instruction_lang":"de",
         "type":"example_sent"
     },
     {
-        "instruction":"Verfasse einen Satz mit dem Wort „Indikatioun“, das im Luxemburgischen die Bedeutung \"Angabe\" hat.",
-        "output":"Den Zeie konnt prezis Indikatiounen zum Täter sengem Ausgesi ginn.",
+        "instruction":"Verwende in einem Satz das luxemburgische Wort „Trousse“, das übersetzt \"Tasche\", \"Etui\" oder \"Mäppchen\" heißt.",
+        "output":"Et huet ee mer d'Trousse mam Vëlosgeschier geklaut.",
         "instruction_lang":"de",
         "type":"example_sent"
     },
     {
-        "instruction":"Verwende „vergiessen“ in einem Satz – das Wort steht im Luxemburgischen für \"vergessen\".",
-        "output":"Dat do vergiessen ech der net!",
+        "instruction":"Formuliere einen Satz mit dem luxemburgischen Ausdruck „Viaduc Dräi Eechelen“, welcher \"Viadukt Dräi Eechelen\" bedeutet.",
+        "output":"Wann ee vun der Stad aus an d'Éislek fiert, da passéiert den Zuch de Viaduc Dräi Eechelen.",
         "instruction_lang":"de",
         "type":"example_sent"
     },
     {
-        "instruction":"Formuliere einen Satz mit dem luxemburgischen Ausdruck „Viruert“, welcher \"Vorort\" bedeutet.",
-        "output":"Mäi Brudder wunnt an engem Viruert vu London.",
+        "instruction":"Erstelle einen Satz, in dem „Bagatell“ vorkommt, was \"Bagatelle\" oder \"Lappalie\" bedeutet.",
+        "output":"Wann eng Zensur gefälscht gëtt, dann ass dat keng Bagatell.",
         "instruction_lang":"de",
         "type":"example_sent"
     },
     {
-        "instruction":"Verwende in einem Satz das luxemburgische Wort „Absolutioun“, das übersetzt \"Absolution\" oder \"Lossprechung\" heißt.",
-        "output":"Nodeem hie seng Sënne gebeicht hat, krut en d'Absolutioun.",
+        "instruction":"Schreibe eine sinnvolle Aussage, in der das luxemburgische Wort „erëmginn“ vorkommt – es bedeutet \"wiedergeben\" oder \"zurückgeben\".",
+        "output":"Du muss mir nach meng Bicher erëmginn!",
         "instruction_lang":"de",
         "type":"example_sent"
     },
     {
-        "instruction":"Include the Luxembourgish word \"ausspullen\" (meaning \"to rinse\" or \"to wash out\") in a sentence.",
-        "output":"Nom Zännwäsche muss de der de Mond ausspullen.",
+        "instruction":"Illustrate a sentence that uses the Luxembourgish word \"Penalty\" signifying \"penalty\".",
+        "output":"D'Ekipp huet duerch e Penalty gewonnen.",
         "instruction_lang":"en",
         "type":"example_sent"
     },
     {
-        "instruction":"Generate an illustrative sentence featuring the word \"all\" from Luxembourgish, translating to \"all\".",
-        "output":"Fir déi Accidentéiert koum all Hëllef ze spéit.",
+        "instruction":"Create a sentence example with the Luxembourgish word \"Gras\" that stands for \"grass\" or \"pot\".",
+        "output":"Bei enger Kontroll gouf eng gréisser Quantitéit Gras an der Dealerin hirem Rucksak fonnt.",
         "instruction_lang":"en",
         "type":"example_sent"
     },
     {
-        "instruction":"Use the term \"Konscht\" in a Luxembourgish sentence, translating to \"artistic turn\", \"trick\" or \"stunt\".",
-        "output":"Et ass keng Konscht, fir hannerzeg ze parken!",
+        "instruction":"Create a sentence example with the Luxembourgish word \"opginn\" that stands for \"to give up\".",
+        "output":"Wéinst deem héije Loyer huet hie säi Geschäft an der Stad missen opginn.",
         "instruction_lang":"en",
         "type":"example_sent"
     },
     {
-        "instruction":"Use the term \"Mitraillette\" in a Luxembourgish sentence, translating to \"machine gun\".",
-        "output":"An der Gare stounge Poliziste mat Mitrailletten.",
+        "instruction":"Use \"Tapéit\" in a sentence, a Luxembourgish word that means \"wallpaper\".",
+        "output":"Déi kniwweleg Fro kënnt ëmmer nees op d'Tapéit.",
         "instruction_lang":"en",
         "type":"example_sent"
     },
     {
-        "instruction":"Show a sentence employing the Luxembourgish word \"Geschnëss\" which means \"hubbub\".",
-        "output":"Bei deem ganze Geschnëss am Restaurant hunn ech de Garçon bal net verstanen.",
+        "instruction":"Show how the Luxembourgish word \"Noutestänner\" meaning \"music stand\" is used in a sentence.",
+        "output":"Ech fäerten, dee kleesperen Noutestänner fält zesummen, wann ech meng Partitur dropleeën.",
         "instruction_lang":"en",
         "type":"example_sent"
     },
     {
-        "instruction":"Use the Luxembourgish word \"ganz\" that translates as \"whole\", \"complete\" or \"completely\" in a complete sentence.",
-        "output":"Ech krut de ganzen Dag näischt geschafft.",
+        "instruction":"Show an example of how to use the Luxembourgish word \"Couloir\" (meaning \"lane\").",
+        "output":"Wärend der Kompetitioun huet all Schwëmmer säi Couloir.",
         "instruction_lang":"en",
         "type":"example_sent"
     },
     {
-        "instruction":"Invent a sentence using \"Zoustand\", the Luxembourgish equivalent of \"state\".",
-        "output":"D'Locatairen hunn d'Wunneng an engem schlëmmen Zoustand hannerlooss.",
+        "instruction":"Write a sentence that includes the Luxembourgish word \"siwenasechzeg\", which translates to \"sixty-seven\".",
+        "output":"An der Urgence goufen haut siwenasechzeg Patiente behandelt.",
         "instruction_lang":"en",
         "type":"example_sent"
     },
     {
-        "instruction":"Craft a sentence including the word \"mëttler\" from Luxembourgish, meaning \"middle\".",
-        "output":"Am Guichet souz e Mann vu mëttlerem Alter.",
+        "instruction":"Insert the Luxembourgish word \"Lach\" (translating to \"hole\") into a sentence.",
+        "output":"D'Firma huet e Lach an der Keess.",
         "instruction_lang":"en",
         "type":"example_sent"
     },
     {
-        "instruction":"Use the Luxembourgish vocabulary item \"Houscht\" (meaning \"cough\") in a sentence.",
-        "output":"Ech kann net mat an d'Schwämm goen, well ech den Houscht hunn.",
+        "instruction":"Insert the Luxembourgish word \"Regierung\" (translating to \"government\") into a sentence.",
+        "output":"Déi nei Regierung gouf gëschter vereedegt.",
         "instruction_lang":"en",
         "type":"example_sent"
     },
     {
-        "instruction":"Form a sentence with the Luxembourgish word \"ecuadorianesch\", meaning \"Ecuadorian\".",
-        "output":"Op eiser Rees hu mir déi ecuadorianesch Kultur kenne geléiert.",
+        "instruction":"Compose an illustrative sentence with \"Gemauschels\", translating from Luxembourgish as \"secrets\" or \"whispering\".",
+        "output":"Mir kréichen äert Gemauschels och nawell gäre mat!",
         "instruction_lang":"en",
         "type":"example_sent"
     },
     {
-        "instruction":"Donne une phrase mettant en contexte le mot luxembourgeois « Terrain » qui se traduit par \"terrain\" ou \"parcelle\".",
-        "output":"Mir hunn e puer interessant Terrainen hannerem Haus leien.",
+        "instruction":"Rédige une phrase intégrant le mot « Reef » en luxembourgeois, qui veut dire \"cerceau\".",
+        "output":"D'Faass gëtt mat dräi Reefer zesummegehalen.",
         "instruction_lang":"fr",
         "type":"example_sent"
     },
     {
-        "instruction":"Élabore une phrase incluant le terme « dräianzwanzegst » en luxembourgeois, signifiant \"vingt-troisième\".",
-        "output":"Eréischt beim dräianzwanzegste Versuch ass d'Experiment perfekt gelongen.",
+        "instruction":"Propose une phrase intégrant « kräfteg », un mot luxembourgeois qui signifie \"fort\" ou \"robuste\".",
+        "output":"Meng Tatta huet e kräftege Puppelchen op d'Welt gesat.",
         "instruction_lang":"fr",
         "type":"example_sent"
     },
     {
-        "instruction":"Propose une phrase intégrant « Monockel », un mot luxembourgeois qui signifie \"monocle\".",
-        "output":"Ëm 1900 war de Monockel e schicken Accessoire vun den Offizéier.",
+        "instruction":"Utilise le mot luxembourgeois « Bevëlkerung » dans une phrase ; il signifie \"population\".",
+        "output":"Nom Äerdbiewe gouf d'Bevëlkerung aus der betraffener Regioun evakuéiert.",
         "instruction_lang":"fr",
         "type":"example_sent"
     },
     {
-        "instruction":"Donne une phrase dans laquelle on retrouve le mot luxembourgeois « schounen » (signification : \"se ménager\").",
-        "output":"Hie muss sech schounen, well e laang krank war.",
+        "instruction":"Écris une phrase avec « Broch », mot luxembourgeois qui se traduit par \"hernie abdominale\".",
+        "output":"Ech gi muer mat engem Broch operéiert.",
         "instruction_lang":"fr",
         "type":"example_sent"
     },
     {
-        "instruction":"Fais une phrase en utilisant le mot « Iwwerschrëft » en luxembourgeois, qui correspond à \"titre\".",
-        "output":"D'Iwwerschrëfte vun de Kapitele si fettgedréckt.",
+        "instruction":"Écris une phrase qui comprend le mot luxembourgeois « untrieden », équivalent à \"se présenter\".",
+        "output":"An där neier Sendung wäerten dräi Kandidate géinteneen untrieden.",
         "instruction_lang":"fr",
         "type":"example_sent"
     },
     {
-        "instruction":"Trouve une phrase dans laquelle figure le mot luxembourgeois « kommunikéieren » (signifiant \"communiquer (avec)\").",
-        "output":"Et ass wichteg, datt déi verschidde Servicer uerdentlech matenee kommunikéieren.",
+        "instruction":"Trouve une phrase où l'on utilise « berechtegt », traduit par \"autorisé\".",
+        "output":"D'Douaniere si berechtegt, de Leit hir Wallissen ze kontrolléieren.",
         "instruction_lang":"fr",
         "type":"example_sent"
     },
     {
-        "instruction":"Construis une phrase en luxembourgeois en utilisant le mot « roden » signifiant \"conseiller\" ou \"recommander\".",
-        "output":"Ech roden der, däin Zëmmer am Hotel fréi genuch ze reservéieren!",
+        "instruction":"Écris une phrase simple contenant « Libreville » (traduction : \"Libreville\").",
+        "output":"Libreville ass d'Haaptstad vum Gabun.",
         "instruction_lang":"fr",
         "type":"example_sent"
     },
     {
-        "instruction":"Utilise le mot luxembourgeois « Kierchefënster » (traduction : \"vitrail (d'église)\") dans une phrase.",
-        "output":"De Bläi vun der Kierchefënster gëtt nei gemaach.",
+        "instruction":"Crée une phrase avec le mot luxembourgeois « Lëtsch », dont la traduction est \"roseau\".",
+        "output":"Mir hu Lëtschen an eisem Weier stoen.",
         "instruction_lang":"fr",
         "type":"example_sent"
     },
     {
-        "instruction":"Crée une phrase dans laquelle « elektresch » (qui signifie \"électrique\") est employé.",
-        "output":"Mir hunn d'elektresch Leitungen ersetze gelooss.",
+        "instruction":"Construis une phrase en luxembourgeois en utilisant le mot « kieren » signifiant \"balayer\".",
+        "output":"Si kieren den Dreck vun engem Eck an deen aneren.",
         "instruction_lang":"fr",
         "type":"example_sent"
     },
     {
-        "instruction":"Écris une phrase qui comprend le mot luxembourgeois « cognacfaarweg », équivalent à \"(couleur) cognac\".",
-        "output":"D'Cliente huet en Adventskranz mat cognacfaarwege Käerze bestallt.",
+        "instruction":"Crée une phrase qui met en contexte le mot « Aschätzung » en luxembourgeois, signifiant \"jugement\" ou \"appréciation\".",
+        "output":"Do gëtt et ënnerschiddlech Aschätzungen, mee ech bleiwe bei menger.",
         "instruction_lang":"fr",
         "type":"example_sent"
     },
     {
-        "instruction":"Benotz \"Richtlinn\" an engem verständleche Saz.",
-        "output":"Et feele Richtlinnen, fir an där Saach konsequent ze handelen.",
+        "instruction":"Erstell e kompletten Saz mam Wuert \"ugrenzend\".",
+        "output":"D'Gemeng huet déi ugrenzend Terraine kaaft, fir d'Stadhaus ze vergréisseren.",
         "instruction_lang":"lb",
         "type":"example_sent"
     },
     {
-        "instruction":"Schreif en originelle Saz mam Wuert \"Pëtrolspräis\".",
-        "output":"D'Pëtrolspräisser sinn an de leschte Méint staark geklommen.",
+        "instruction":"Formuléier en eenzege Saz mat \"Homosexualitéit\" dran.",
+        "output":"Hien huet et laang net fäerdegbruecht, iwwer seng Homosexualitéit ze schwätzen.",
         "instruction_lang":"lb",
         "type":"example_sent"
     },
     {
-        "instruction":"Benotz \"Dronk\" op eng richteg Manéier am Saz.",
-        "output":"Pass op, dee Kärel do huet e rosenen Dronk!",
+        "instruction":"Benotz \"goen\" an engem gudde Beispillsaz.",
+        "output":"Hie wäert säi Wee scho goen!",
         "instruction_lang":"lb",
         "type":"example_sent"
     },
     {
-        "instruction":"Schreif e flotte Saz mam Wuert \"Coupe\".",
-        "output":"Komm, mir drénken eng Coupe Cremant!",
+        "instruction":"Fann e Beispillsaz, wou \"Prouf\" gutt dran passt.",
+        "output":"D'Doktesch huet eng Prouf am Laboratoire analyséiere gelooss.",
         "instruction_lang":"lb",
         "type":"example_sent"
     },
     {
-        "instruction":"Bau e Saz, wou \"eenzeg\" gebraucht gëtt.",
-        "output":"Meng net, du wiers deen Eenzegen, deen op déi Iddi komm ass!",
+        "instruction":"Formuléier en eenzege Saz mat \"Terrain\" dran.",
+        "output":"Mir bräichten d'Meenung vu Leit vum Terrain.",
         "instruction_lang":"lb",
         "type":"example_sent"
     },
     {
-        "instruction":"Benotz \"Liwwerservice\" a schreif e flotte Saz domat.",
-        "output":"Fir eng Faillite ze evitéieren, huet de Restaurant an eisem Duerf e performante Liwwerservice opgebaut.",
+        "instruction":"Benotz \"Säitestrooss\" a schreif e flotte Saz domat.",
+        "output":"An der Säitestrooss sinn nach e puer Parkplaze fräi.",
         "instruction_lang":"lb",
         "type":"example_sent"
     },
     {
-        "instruction":"Fann e Beispillsaz, wou \"Geneemegung\" gutt dran passt.",
-        "output":"D'Gemeng huet eis d'Geneemegung ginn, fir eng Garage ze bauen.",
+        "instruction":"Setz \"ausbehalen\" an engem Beispillsaz an.",
+        "output":"Dir kënnt d'Hiem direkt ausbehalen, well nach eng Rëntge gemaach gëtt.",
         "instruction_lang":"lb",
         "type":"example_sent"
     },
     {
-        "instruction":"Gëff mer e Beispillsaz mam Wuert \"staark\" dran.",
-        "output":"De Concert vu gëschter Owend, dee war staark!",
+        "instruction":"Schreif e Saz, wou \"alljärlech\" kloer erkennbar ass.",
+        "output":"De Veräin invitéiert op säin alljärlechen Ausfluch op Paräis.",
         "instruction_lang":"lb",
         "type":"example_sent"
     },
     {
-        "instruction":"Setz \"Proffi\" an engem Saz ëm.",
-        "output":"Et fueren nëmme Proffie bei där Vëloscourse mat.",
+        "instruction":"Erfann e Beispill mat \"Hodar\" an engem Saz.",
+        "output":"Déi rout Friichte vum Hodar heesche Mullebutzen.",
         "instruction_lang":"lb",
         "type":"example_sent"
     },
     {
-        "instruction":"Formuléier en eenzege Saz mat \"Bounestaang\" dran.",
-        "output":"Fir de Plaffong unzesträichen, bräichte mer esou eng Bounestaang ewéi däi Brudder.",
+        "instruction":"Schreif e flotte Saz mam Wuert \"Klarinett\".",
+        "output":"Dat do ass ënner aller Klarinett!",
         "instruction_lang":"lb",
         "type":"example_sent"
     },
     {
-        "instruction":"Write the full content of a digital news piece for this headline:\n\"Georges Heirendt to replace Jean-Louis Schiltz as president\"",
-        "output":"Souwuel de Jean-Louis Schiltz, grad wéi och de Michel Wurth ginn hir Posten als President respektiv Vize-President of, sou eis Informatiounen. Nom Rumouers beim Spidolsgrupp Robert Schuman waren e Méindeg d'Verwaltungsréit vun de béiden Entitéiten, der SA an der Fondatioun beieneen, fir iwwer personell Changementer an der Gouvernance ze decidéieren.Deemno ginn eise Sourcen no souwuel de Jean-Louis Schiltz, grad wéi och de Michel Wurth hir Posten als President respektiv Vize-President vun der SA vum Spidolsgrupp of.RTL-Informatiounen no hate Schiltz a Wurth dës Charge am Mee zejoert iwwerholl, woubäi dunn awer ewell fixéiert gi war, datt d'Leedung vun der SA op 1 Joer limitéiert wier.Deemno wäert de Jean-Louis Schiltz just nach President vun der HRS-Fondatioun bleiwen an et kënnt e neie President un d'Spëtzt vun der SA, déi d'Spidolsaktivitéite vun de Sitten um Kierchbierg, op der Gare an zu Esch regroupéiert.Vize-President vun der SA soll eise Sourcen no de Claude Seywert bleiwen.D'Fondatioun ass deen eenzegen Aktionär vun der SA vun de Robert Schuman Spideeler.",
+        "instruction":"Create a news article as it would appear on a website with this headline:\n\"38-year-old man fatally injured during argument on Saturday morning\"",
+        "output":"De presuméierten Täter, e Mann vun 32 Joer, gouf op Uerder vum Parquet festgeholl. Déidleche Sträit an engem Appartement e Samschdeg de Moien zu Diddeleng. Wéi de Parquet mellt, wier e Mann vun 38 Joer an enger Ausernanersetzung tëscht zwou Persounen déidlech blesséiert ginn. D'Police, Parquet an Untersuchungsriichter waren op der Plaz. De presuméierten Täter, e Mann vun 32 Joer, gouf op Uerder vum Parquet festgeholl an huet e Samschdeg am Nomëtteg Rendez-vous beim Untersuchungsriichter. Et gëtt eng Autopsie gemaach an d'Police judiciaire ass mat der Enquête chargéiert. De Parquet erënnert drun, datt d'Présomption d'innoncence gëllt, soulaang d'Schold net definitiv viru Geriicht erwisen ass.",
         "instruction_lang":"en",
         "type":"title_to_article"
     },
     {
-        "instruction":"Imagine this is a breaking news headline—write the article:\n\"Luxembourg's basketballers in Small States semi-finals\"",
-        "output":"D'Lëtzebuerger Dammen-Nationalekipp am Basket huet en Donneschdeg op der EM vun de klenge Länner mat 66:39 géint Norwegen gewonnen. Op der Basket-Europameeschterschaft vun de klenge Länner an Irland leeft et weiderhi gutt fir d'Nationalekipp vun den Dammen aus dem Grand-Duché. Si hunn hir dräi Matcher an der Virronn souverän gewonnen a stinn an der Halleffinall. An der éischter Partie hat een Zypern mat 71:49 geklappt. Am Match duerno koum eng 70:47-Victoire géint Irland dobäi. En Donneschdeg hunn d'Lëtzebuergerinne sech dunn och nach géint Norwegen souverän mat 66:39 behaapt. D'Lëtzebuerger Nationalekipp kritt et e Samschdeg um 20.30 Auer eiser Zäit an der Halleffinall mat Malta ze dinn. Malta huet am Grupp A Plaz zwee beluecht. An der anerer Halleffinall sti sech Dänemark an Norwegen géigeniwwer.",
+        "instruction":"Imagine this is a breaking news headline—write the article:\n\"Various accidents leave five people injured on Monday\"",
+        "output":"Ënnert anerem goufen et Accidenter zu Stroossen, Miersch, Suessem a Konsdref. Ee Blesséierte gouf et en Dënschdeg kuerz no hallwer 2 an engem Accident zu Stroossen an der Route d'Arlon. Zwee Ween haten sech hei ze pake krut. Weider mellt den 112 en Accident géint 23 Auer e Méindeg den Owend tëscht Miersch a Schëndels. Hei waren en Auto an ee Moto anenee gerannt. Och hei gouf eng Persoun verwonnt. Géint 20 bis 6 e Méindeg den Owend waren um Kierchbierg an der Avenue John F. Kennedy zwee Cycliste gefall. Déi zwou Persoune goufe blesséiert. Soss Detailer ginn et keng. Kuerz no fënnef Auer e Méindeg den Owend waren op der Tréierer Autobunn tëscht dem Kierchbierg an dem Centser Tunnel en Auto an e Motto anenee gerannt. Eng Persoun gouf verwonnt. Um Scheedgen an der Rue Rosswinkel hat kuerz no 20 Auer ee Bam gebrannt. D'Pompjeeë vu Konsdref waren op der Plaz. An zu Nidderkuer an der Rue Pierre Gansen war géint 22 Auer eng See a Brand geroden. D'Pompjeeë vu Suessem-Déifferdeng waren am Asaz.",
         "instruction_lang":"en",
         "type":"title_to_article"
     },
     {
-        "instruction":"Based on this headline, produce a newsworthy story:\n\"Investigation into railway crash in Bettembourg almost complete\"",
-        "output":"Dat schreift de Journal um Dënschdeg a krut dat vum Porte-Parole vun der Justiz confirméiert. De 14. Februar 2017 waren tëscht Beetebuerg a Zoufftgen jo e franséische Gidderzuch, an e lëtzebuergesche Persounenzuch kollidéiert. Eng Persoun war deemools ëm d’Liewe komm. De Journal krut confirméiert, dass de leschte Rapport vun engem Schwäizer Expert d’lescht Woch un den zoustännegen Untersuchungsriichter gaange wier. Parallel goufen och, no enger juristescher Demande an den USA, d’Messenger-Daten vum verstuerwene Maschinist ausgewäert. Um Untersuchungsriichter wier et deemno elo, ze decidéieren wéi et weidergeet: op Leit ugeklot ginn, respektiv op d’Affär klasséiert gëtt.",
+        "instruction":"Write a realistic online article with quotes, facts, and structure for this headline:\n\"Over 7,000 new cases in last 24 hours\"",
+        "output":"Fir d'éischte Kéier zanter Mee ass d'Siwen-Dages-Inzidenz an Däitschland op e Wäert vun iwwer 50 geklommen. Dat huet den RKI matgedeelt. Dem Robert Koch-Institut no läit de Wäert elo bei 51,6. Gëschter louch en nach bei 48,8, virun enger Woch bei 32,7. An de leschte 24 Stonne goufen 8.092 Neiinfektioune mam Virus registréiert a 17 Doudesfäll am Zesummenhang mat enger Infektioun sinn dobäikomm. Zanter dem Ufank vun der Pandemie gouf et an Däitschland iwwer 3,86 Milliounen nogewisen Infektiounen. 91.973 Corona-Doudeger goufe gezielt.",
         "instruction_lang":"en",
         "type":"title_to_article"
     },
     {
-        "instruction":"Based on this headline, produce a newsworthy story:\n\"'The tobacco and nicotine industry wants to get the world's youth addicted'\"",
-        "output":"D'Tubaksindustrie géif mat allen Tricke schaffen. E-Zigaretten a knätschege Faarwe mat séissem Goût géife bal wéi eng Spillsaach verkaf ginn. D'Geschicht géif sech widderhuelen. An Europa wär d'Situatioun besonnesch bedenklech. D'WHO schätzt, datt weltwäit 37 Milliounen Teenager tëscht 13 a 15 Joer schonn Tubak consomméieren. Dobäi kommen nach Millioune Jonker, déi och E-Zigaretten notzen. Do ass zwar keen Tubak dran, mä Nikotin, dee séier süchteg mécht. D'Federatioun vum E-Zigarettenhandel an Däitschland huet d'Kritik vun der Weltgesondheetsorganisatioun zeréck gewisen. Zilgrupp vun den E-Zigarette wären Erwuessener, déi hiren Tubakkonsum wéilte reduzéieren oder ganz wéilten ophalen.",
+        "instruction":"Turn this concise title into a full-fledged online article:\n\"Police appeal for help identifying credit card thieves\"",
+        "output":"Den 29. August 2018 goufen an engem Akafszenter zu Esch, grad wéi an enger Wunning vum Affer zu Zolwer Moudeschmuck an eng Kreditkaart geklaut. Kuerz Zäit dono gouf eng gréisser Zomm Sue vun 2 Bancomaten opgehuewen. Bei den Täter handelt et sech ëm déi 2 Persounen, déi een op de Fotoe gesäit. All Informatiounen iwwert d'Identitéit vun de Persounen oder wou si sech ophalen, si fir d'Police vu Bieles\/Suessem um Telefon 244521000.",
         "instruction_lang":"en",
         "type":"title_to_article"
     },
     {
-        "instruction":"Compose a structured and informative online article using this headline:\n\"Ministry of Health warns of common winter infections\"",
-        "output":"En Vue vum Wanter erënnert d‘Santé nach eng Kéier dorun, sech virun den heefegste Krankheete vun den Otemweeër ze schützen. Krankheete wéi d'Gripp, d'Bronchiolite a Covid kéinten epidemesch Wellen ausléisen an zu weideren Infektioune féieren, wat de Gesondheetssystem géif belaaschten. Mat Impfungen a Gestes barrières kéint ee sech schützen. Tëscht November an Dezember zejoert hätte méi wéi 260 Kanner ënner zwee Joer wéinst enger Bronchiolite missen hospitaliséiert ginn. Donieft goufen de leschte Wanter knapp 54.000 Infektioune mat Covid a ronn 10.000 Fäll vun der Gripp registréiert.",
+        "instruction":"Turn this headline into a news report:\n\"8 years of prison, half suspended for fatal attack\"",
+        "output":"Den Täter hat am November 2019 zu Lénger e Mann mat enger voller Fläsch op de Kapp geschloen, wat e puer Deeg méi spéit zum Doud vum Affer sollt féieren. Um Geriicht an der Stad ass en Dënschdeg e Mann zu 8 Joer Prisong verurteelt ginn, wéinst Kierperverletzung mat Doudesfolleg. D’Hallschent vun der Strof ass op Sursis. Nieft d’Prisongsstrof kommen nach Dedommagementer an Héicht vun 30.000 Euro derbäi, fir d’Kand vum Affer an deem seng Mamm.",
         "instruction_lang":"en",
         "type":"title_to_article"
     },
     {
-        "instruction":"Compose a structured and informative online article using this headline:\n\"23 year old motorcyclist dies in accident\"",
-        "output":"Wéi d'Police e Mëttwoch den Owend matdeelt, koum et um CR152 tëscht Réimech a Bech-Klengmaacher zu engem déidlechen Accident mat engem Auto an engem Moto. Beim Accident, dat géint 14 Auer e Mëttwoch de Mëtteg geschitt ass, ass en 23 Joer ale Motorradschauffer vu Welleschten trotz Éischtversuergung nach op der Plaz u senge schwéiere Blessure gestuerwen. Op der Plaz war de Miess- an Erkennungsdéngscht, dee mat den Ermëttlungen, fir déi genee Ursaach vum Accident erauszefannen, beoptraagt gouf. D'Streck war fir d'Dauer vun de Rettungsaarbechte fir de Verkéier gespaart.",
+        "instruction":"Using the headline below, compose a detailed online news article:\n\"Drunken man vandalised police station; sparked brawl at local café\"",
+        "output":"Zu Péiteng war an der Nuecht op en Donneschdeg eng méi lass. Géint 00.40 Auer koum et op der Place du Marché zu enger Kläpp, nodeems ee staark alkoholiséierte Mann sech op enger Terrass dernieft beholl hat. De Mann huet d'Terrass verlooss an ass laanscht ee Chantier an der Géigend komm. Hei huet hien eng Stäip aus Metall matgoe gelooss. Mat der Stäip am Grapp koum hie laanscht de Policebüro an huet do mam metallenen Objet géint d'Glasdier vum Gebai geschloen, déi doduerch futti gaangen ass. Duerno huet den alkoholiséierte Mann sech zeréck op de Wee fir op d'Terrass gemaach. Do huet hien déi aner Gäscht rose gemaach, doduerch datt hien d'Metallstäip op d'Terrass geheit huet. Eng Rei Gäscht hunn dat net gutt opgeholl an hunn eng Kläpperei mam Mann ugefaangen. Dëse gouf doduerch am Gesiicht blesséiert. Zwee vun den Aggresseuren hu sech no der Dot selwer der Police gestallt, zu deenen anere potentiellen Ugräifer lafen elo Ermëttlungen. De blesséierte Mann koum fir d'Behandlung an d'Klinik a konnt duerno de Recht vun der Nuecht an der Ausniichterungszell vum Policebüro verbréngen.",
         "instruction_lang":"en",
         "type":"title_to_article"
     },
     {
-        "instruction":"Write a detailed report that aligns with this news headline:\n\"Germany extends duration of border checks\"",
-        "output":"D'Ministerpresidentin vu Rheinland-Pfalz Malu Dreyer wëll mam däitschen Inneminister Horst Seehofer iwwert d'Grenzkontrolle mat Lëtzebuerg schwätzen. Et kéint net sou bleiwen, datt d'Grenze mat der Belsch an Holland anescht behandelt gi wéi déi zum Grand-Duché. Si wier awer zouversiichtlech, datt een an noer Zukunft kéint eng aner Léisung fannen. Däitschland huet e Mëttwoch jo seng Grenzkontrollen zu Lëtzebuerg, Frankräich, Dänemark, Éisträich an der Schwäiz op en neits ëm 20 Deeg verlängert. Déi däitsch Grenzen mat der Belsch an Holland si weider op. Méi wéi eng Dose Gemengen aus der der Lëtzebuerger-däitscher Grenzregioun hate sech jo offiziell via Bréif un d'Malu Dreyer adresséiert, fir en Enn vun de Kontrollen ze fuerderen.",
+        "instruction":"Write the full content of a digital news piece for this headline:\n\"Up to 15% of the global population suffers from learning disabilities\"",
+        "output":"Ënner Léierschwächte versteet een allgemeng Dyslexie oder Recheschwieregkeeten - d’Associatioun Dysphasie.lu wëll de Betraffenen hei am Land hëllefen. Weltwäit hunn tëscht 12 a 15 Prozent vun de Leit Léierschwächten ewéi Dyslexie oder Recheschwieregkeeten. Dowéinst setzt sech zanter 16 Joer d’Associatioun Dysphasie.lu hei am Land an, fir dëse Mënschen ze hëllefen a se nach besser z’ënnerstëtzen. Zum Beispill kréie se Nohëllefsstonnen ugebueden. D’Zil vun der Associatioun Dysphasie.lu ass et, Leit mat Léierschwächten an hiren Elteren ze hëllefen. Donieft wëll d’Associatioun nach besser iwwer Léiwerschwächten informéieren a sensibiliséieren. D’Associatioun bitt an der Woch a samschdes Nohëllefsstonnen un. Ëmmer méi Enseignanten entdecke Léierschwächte fréi. Et ginn dann och verschidden Unzeechen dofir. ZanterJore kréie Kanner mat Léierstéierungen an der Schoul hei am Land eng besser Ënnerstëtzung duerch spezialiséiert Enseignanten. Eng 300 där Enseignantë sollte rezent agestallt ginn. Bis ewell gouf awer nëmmen en Deel dovun agestallt. D’Associatioun schafft dann och weiderhin un Léisungen, fir d’Konditiounen an deem Beräich hei am Land ze verbesseren.",
         "instruction_lang":"en",
         "type":"title_to_article"
     },
     {
-        "instruction":"Write a realistic online article with quotes, facts, and structure for this headline:\n\"September re-opening for foreign tourists eyed up\"",
-        "output":"Den indoneseschen Autoritéiten no soll den Touristesecteur, virun allem zu Bali, vu September un erëm opgoen. Trotz de klammenden Zuelen vu Corona-Infektioune soll bis Enn Juli d'Plagen, Tempelen an aner touristesch Aktivitéiten zu Bali fir déi lokal Bevëlkerung erëm opgoen, sou de Gouverneur. Vum 11. September u sollen dann och déi Aktivitéite fir auslännesch Touristen erëm opgoen. Do ass nach net kloer, ob Touristen aus aller Welt wäerte kënnen areesen oder ob do Restriktioune wäerte gesat ginn. E Méindeg waren 1.900 offiziell Fäll zu Bali rezenséiert ginn, dovunner 23 gestuerwen.",
+        "instruction":"Create a digital press piece for the headline below:\n\"Fatal accident between Dudelange and Zoufftgen on Wednesday\"",
+        "output":"Zwou Persounen hunn an de leschte Stonnen hiert Liewen op de Lëtzebuerger Stroosse gelooss. An der Nuecht op en Donneschdeg ass en däitsche Chauffer op der A6 bei Sterpenich, direkt hannert der belscher Grenz, mat senger Camionnette ongebremst an e Camion geknuppt, dee wéinst engem éischten Accident do am Stau stoung. De Mann ass nach op der Plaz gestuerwen. E weideren déidlechen Accident gouf et um CR160. E Mëttwoch kuerz virun 18.30 Auer krute sech tëscht Diddeleng an dem franséische Suuftgen en Auto an e Moto ze paken. De 47 Joer ale Motocyclist aus dem franséische Grenzgebitt huet d'Kollisioun net iwwerlieft. Op Uerder vum Parquet gouf d'Spueresécherung op d'Plaz geruff a béid Gefierer saiséiert.",
         "instruction_lang":"en",
         "type":"title_to_article"
     },
     {
-        "instruction":"Write a detailed report that aligns with this news headline:\n\"Accident between Moesdorf and Essingen leaves two people injured\"",
-        "output":"En Auto war an der Nuecht op e Freideg kuerz no 1 Auer vun der Strooss ofkomm an an de Gruef geroden. De Samu vun Ettelbréck an d’Secouriste vu Biissen, Miersch, Ettelbréck an aus der Fiels waren op der Plaz.",
+        "instruction":"Imagine this headline appears on a news site—write the full article:\n\"Two minors placed in Schrassig prison after arrest\"",
+        "output":"An der Nuecht vun e Samschdeg op e Sonndeg goufen zwee Jonker festgeholl, well si ënnert anerem sollen an en Haus agebrach sinn a Saache geklaut hunn. Déi zwee Mineure ware scho virdru wéinst änleche Virfäll festgeholl ginn. Géigeniwwer der Police hu si uginn, 12 respektiv 13 Joer al ze sinn. D'Beamten hunn awer doru gezweiwelt an den Alter wëssenschaftlech schätze gelooss. Deemno sollen déi Zwee tëscht 16 a 17 Joer al sinn.D'presuméiert Täter sollte virleefeg an d'Unisec op Dräibuer kommen. Dës war awer voll, sou dass de Parquet schlussendlech entscheet huet, déi zwee Mineuren zu Schraasseg am Prisong ënnerzebréngen. Dat ënnert anerem mam Argument, dass si scho virdru stroffälleg goufen. Eng Enquête gouf lancéiert an e Jugendriichter mat der Betreiung vun de Mineure beoptraagt.Natierlech gëllt d'Onscholdsvermuddung, bis et zu engem Urteel kënnt.",
         "instruction_lang":"en",
         "type":"title_to_article"
     },
     {
-        "instruction":"Pretend you're a journalist and write the article for this headline:\n\"Luxembourgish medical team to support Portuguese hospitals\"",
-        "output":"Frankräich a Lëtzebuerg schécken Dokteren a Fleegepersonal a Portugal, fir do an zwee Spideeler ze hëllefen. Portugal ass jo aktuell besonnesch staark vum Covid getraff. Lëtzebuerg schéckt Verstäerkung a Portugal - wéi d'Regierung e Freideg den Owend an engem Communiqué matgedeelt huet, mécht sech e Sonndeg de Moien eng Ekipp vun engem Dokter an enger Infirmière op de Wee op Evora. Si sollen do 2 Woche laang Covid-Patienten am Spidol behandelen. Viraussiichtlech den 20. Februar soll dann eng 2. Ekipp a Portugal fléien. Aus Frankräich sinn et een Dokter an zwee Leit Fleegepersonal. Portugal hat schonn Ënnerstëtzung aus Däitschland acceptéiert. 26 Dokteren an Infirmiere waren dat.",
+        "instruction":"Craft an informative news article based on this title:\n\"Google data centre info meeting postponed\"",
+        "output":"Wou ass de Projet \"Google-Datazenter\" drun? Eng Infoversammlung fir Mëtt November ass net ofgesot, mä den Datum kéint liicht no hanne réckelen. Wéi de Buergermeeschter vu Biissen, de Jos Schummer ons erkläert huet, wéilt ee gutt preparéiert sinn an dowéinst \"léiwer eng Woch méi laang dru schaffen\". Anerersäits wier een net ënner Zäitdrock. Virgesinn ass, datt d'Vertrieder vun de concernéierte Ministèren a vun der Gemeng Erklärunge ginn. D'Vertrieder vu Google wieren à priori net dobäi, mä d’Presentatioun wier mam US-Konzern ofgeschwat. RTL-Informatiounen no ass déi éischt Ëmweltprüfung fir den Datazenter ofgeschloss. Dem Biissener Buergermeeschter no hätt Google \"seng Aarbecht gutt gemaach\" an d’Autoritéite géingen den US-Konzern net anescht behandele wéi eng aner Entreprise. Detailer géingen nach gekläert ginn, wéi beispillsweis eng Pufferzon tëscht dem geplangte Standuert vum Datazenter an dem Zentrum vum Duerf an der Industriezon, oder nach Kompensatiounsmoossnamen fir Beem déi mussen gehae ginn.",
         "instruction_lang":"en",
         "type":"title_to_article"
     },
     {
-        "instruction":"Produis un texte journalistique inspiré du titre : \"Luc Frieden au conseil de la Bourse de Luxembourg\"",
-        "output":"E Freideg de Moie gouf de fréieren CSV-Minister Administrateur vun der Bourse, fir do d'Interesse vun der BIL ze vertrieden. De Luc Frieden ass jo zanter Enn Abrëll offiziell President vum BIL-Verwaltungsrot. De Conseil d'administration vun der BIL war bis dohi vum François Pauly dirigéiert ginn. Elo ersetzt de Luc Frieden de François Pauly och am Conseil vun der Lëtzebuerger Bourse, wou der BIL als Actionnaire 2 Plazen zoustinn. De Luc Frieden gehéiert jo och zu deene 4 Nimm, déi a Fro kommen, fir als Spëtzekandidat fir d'CSV an déi nächst Chamberwahlen ze goen. De Luc Frieden ass jo och President vum Verwaltungsrot vu Saint-Paul, ënnert anerem Editeur vum Lëtzebuerger Wort, a vum Hierschtsemester u gëtt de fréiere Finanzminister Professer op der Uni St. Gallen. Den CSV-Politiker hält als \"Gastprofessor\" an der Economie e Cours iwwert d'institutionell Organisatioun an d'Bankerecht an der Eurozon.",
+        "instruction":"Rédige un article crédible sur cette information : \"Taux de chômage inchangé à 6,9%\"",
+        "output":"17.356 Leit hunn de leschte Mount no enger Aarbecht gesicht, dat sinn der 567 manner ewéi am Juli zejoert, do louch de Chômagetaux nach bei 7,3%. De leschte Mount hu sech 1.935 Leit op der Adem ageschriwwen, 692 vun hinnen hunn dat déi éischte Kéier gemaach. 7.145 Leit kruten am Juli Chômage. Enn Juni waren iwwerdeems 5-502 Leit an enger Beschäftegungsmesure.",
         "instruction_lang":"fr",
         "type":"title_to_article"
     },
     {
-        "instruction":"Décris les faits, le contexte et les conséquences liés à ce titre : \"Près de 1.500 cas de cybercriminalité enregistrés en 2020\"",
-        "output":"Gréisstendeels goufen dobäi Leit geschiedegt, wëll hir PCen a Serveure gehacked goufen. Zum Deel hunn d'Cyber-Gängster och Donnéeë geklaut, déi du kryptéiert goufen a géint e Léisegeld nees deblockéiert goufen - sougenannt \"Ransomware\"-Attacken, déi et och bei eenzele grousse Lëtzebuerger Firme goufen. Eng aner Form vun Cyberkriminalitéit sinn d'Phishing-Attacken oder d'Arnaque au président. Duerch d'Connectivitéit an der Pandemie huet dëse Phenomen nach zougeholl - dat äntwert d'Justizministesch Sam Tanson den Diddelenger LSAP-Deputéierten Di Bartolomeo a Biancalana op eng parlamentaresch Fro, wou si op déi grouss belsch Police-Operatioun SKY ugespillt hunn, bei där och d'Lëtzebuerger Spezialunitéite mat agebonne waren. Wärend dëser Aktioun, wou och am grousse Stil verschlësselt Messagen dechiffréiert konnte ginn, goufen et an der Belsch 48 Arrestatiounen a 17 Tonne Kokain, déi sécher gestallt goufen. Der Ministesch no kéint dës Aktioun och Suitten hei am Land hunn, wann d'belsch Autoritéiten dëst denoncéiere géifen. An deem Fall misst awer gekuckt ginn, ob déi geliwwert Preuven och an der Lëtzebuerger Juridictioun zouléisseg sinn. Bis ewell wier de Parquet awer nach mat kenger belscher Demande saiséiert.",
+        "instruction":"À partir de ce titre, rédige un article clair, structuré et informatif : \"Cargolux: Négociations avec partenaires sérieux, difficiles\"",
+        "output":"Orientéierungsdebatt iwwert d'Cargolux, wou et nach eemol ëm den Deal mat Qatar Airways a virun allem ëm d'Zukunft vun der Gesellschaft gaangen ass. D'Regierung huet nach eemol verdeedegt, dass Qatar Airways mat erageholl gouf. Um Pabeier hätt et no engem gudde Partner ausgesinn. Wat d'Zukunft ugeet, muss een dem Nohaltegkeetsminister Claude Wiseler no a 4 Schrëtt virgoen. D'Sortie vu Qatar Airways muss professionnel preparéiert ginn, de Management muss eng Strategie ausschaffen an dem Verwaltungsrot presentéieren. Dorophsi muss de sënnvollste Partner fonnt ginn a schlussendlech muss een d'Kapital vun der Cargolux héijen. D'Verhandlunge mat potentielle Partner wieren extrem schwiereg an de Minister huet net Wëlles d'Chamber an all Detailer anzeweien, soss wier et onméiglech een ze fannen. Prinzipiell huet de Claude Wiseler ënnerstrach, dass ee keen neie Partner gemoolt kritt.",
         "instruction_lang":"fr",
         "type":"title_to_article"
     },
     {
-        "instruction":"Transforme ce titre en article journalistique narratif : \"Le Luxembourg a extradé un ressortissant espagnol vers l'Allemagne\"",
-        "output":"De Mann vu 45 Joer gouf bei d'Police vun Tréier bruecht. Géint hie gouf et en internationale Mandat d'arrêt, well en 2017 am däitsche Kehl en Auto soll geklaut hunn.",
+        "instruction":"Transforme ce titre en article journalistique narratif : \"Que devient le château de Schengen?\"",
+        "output":"Virun de Chamberwale war nach annoncéiert ginn, datt eventuell eng Hotelschoul kéint doranner logéiert ginn? Dës parlamentaresch Fro stellt d'Miseler CSV-Deputéiert Octavie Modert a wëll gewuer ginn, wou dee Projet drun ass. Ëmmerhin e Gebai aus dem 13. Joerhonnert, dat klasséiert ass a wou bis 2014 en Hotel-Restaurant-Betrib dra war, nodeem den Uerde vun den Elisabethrinnen hei während 70 Joer logéiert hat. D'Ministeren Etienne Schneider a Pierre Gramegna bleiwen evasiv an hirer Äntwert a soen, datt de Projet vun enger Hotelfachschoul nach an engem Stadium vun \"analyse préliminaire\" wier, fir iwwerhaapt mol ze préiwen, ënnert wéi enge Konditiounen de Staat d'historesch Gebailechkeete kéint kafen. Duerfir wier de Projet vun enger neier Hotelschoul zu Schengen och nach net am Staats-Budget vun dësem Joer virgesinn. Den Ament gehéiert d'Schlass dem Immobilien-Grupp Regus. D'Ministere präziséieren awer, datt e Besoin un Ausbildungsméiglechkeete fir den Horesca-Secteur besteet, well an dësem Domaine eng ronn 21.000 Plaze géife gezielt ginn.",
         "instruction_lang":"fr",
         "type":"title_to_article"
     },
     {
-        "instruction":"Imagine un article en rapport avec cette brève : \"Forte baisse du prix de l'essence ce mercredi\"",
-        "output":"De Maximalpräis fir de Liter 95er (E10) geet e Mëttwoch um Hallefnuecht ëm 4,6 Cent erof op dann 1,203 Euro de Liter. Den 98er Octan (E5) fält ëm dat selwecht op 1,268 Euro de Liter. Da gëtt och de Mélange 2-T gëtt 4,6 Cent méi bëlleg. Dee kascht dann nach 1,791 Euro de Liter.",
+        "instruction":"À partir du titre suivant, écris un article digne d'un grand quotidien : \"Imposant contrôle de police près de la gare de Luxembourg\"",
+        "output":"Virun enger décker Woch gouf et eng grouss Policekontroll am Stater Garer Quartier. Bei enger Persoun déi no der Policeaktioun an de Centre de rétention bruecht gouf huet sech wärend den Ermëttlungen eraus gestallt, datt et géint si en europäeschen Haftbefeel gëtt, wéinst Verstéiss géint déi däitsch Droge-Gesetzgebung. De Parquet huet ordonéiert, datt déi Persoun festgeholl gëtt. Bal 90 Polizisten waren de 7te Februar an der Rue Joseph Junk an an der Rue du Fort Neipperg am Asaz. Am Fokus stoungen Drogen a Waffen, awer och d'Pabeiere vun de Leit an d'Geneemegunge vu Betriber. 85 Persoune goufe kontrolléiert. Ënner anerem war festgestallt ginn, datt 6 Leit illegal am Land waren.",
         "instruction_lang":"fr",
         "type":"title_to_article"
     },
     {
-        "instruction":"Fais un article détaillé comme s'il devait paraître sur le site d'un journal : \"Fränk Schleck: WADA d'accord avec le jugement de l'ALAD\"",
-        "output":"D'Welt Anti Doping Agence geet net an Appel géint d'Uerteel vun der ALAD am Fall Fränk Schleck. Dat deelt de Service Presse vun der WADA mat. No der internationaler Vëlosfederatioun UCI war d'WADA déi lescht Instanz, déi nach hätt kënnen Appel maachen. Deemno bleift et beim Uerteel, dat den 30te Januar gesprach gouf. De Fränk Schleck gouf jo retroaktiv op de 14te Juli fir ee Joer gespaart.",
+        "instruction":"Crée une couverture journalistique crédible à partir de : \"Chauffeur sans permis arrêté par la police\"",
+        "output":"Um Briddel gouf e Freideg de Moien kuerz no 7 Auer e Chauffer verhaft, deen e Meedchen vu 15 Joer ugestouss hat, nodeems hien duerch rout gefuer war. Dat jonkt Meedchen gouf schwéier blesséiert. Den Alkoholtest beim Chauffer war positiv. Domat net genuch: De Mann hat scho virun enger Zäit de Führerschäin wéinst Alkohol um Steier ewech geholl kritt. Hie gouf op Uerder vum Parquet verhaft.",
         "instruction_lang":"fr",
         "type":"title_to_article"
     },
     {
-        "instruction":"Construis un article autour de ce titre accrocheur : \"3 machines volées dans la zone industrielle Fischbach\"",
-        "output":"An der Nuecht op e Méindeg goufen op dem Site vun der RWZ AGRI S.à r.l. zu Fëschbech bei Klierf géint 0.30 Auer 3 Gefierer geklaut. Et waren dat 2 Teleskoplader vun der Mark CLAAS an ee klenge Radlader vun der Mark KRAMER. Informatioune fir d'Police Ëlwen um 24487200 oder den 113.",
+        "instruction":"Imagine un article de presse basé sur ce titre : \"Jair Bolsonaro rappelé à l'ordre par les réseaux sociaux\"",
+        "output":"Twitter huet 2 Messagë vum brasilianesche President geläscht, well hien doran de Sënn vun den Isolatiounsmoossnamen am Kampf géint de Corona unzweiwelt. D'Messagen hätte géint eng Reegel verstouss a géifen de Risk fir eng Weiderverbreedung vum Virus erhéijen, sou Twitter. De Bolsonaro hat am Bezuch op d'Pandemie vun Hysterie geschwat an de Covid-19 als \"kleng Grupp\" bezeechent.",
         "instruction_lang":"fr",
         "type":"title_to_article"
     },
     {
-        "instruction":"Développe ce sujet dans un format d'article de journal : \"Pisa: 5.700 élèves luxembourgeois vont être testés\"",
-        "output":"Vun en Dënschdeg un, an nach bis de 25. Mee, maachen d'Lëtzebuerger Lycéeë bei der 5. Editioun vum Pisa-Test mat. Des kéier ginn d'Schüler haaptsächlech op hir Fähegkeet an der Mathé getest, awer och d'Performancen amTextverständnisan an de Science ginn analyséiert. 5.700 Schüler, haaptsächlech aus de 9e Klasse, vum ganze Grand-Duché maachen zejoert mat. D'Epreuve sinn all Kéiers Moies an daueren 3 an eng hallef Stonn. 40% vun de Froe ginn a Form vun engem „Choix multiple“ gestallt, déi aner 60% vun de Froen, kënnen d'Schüler fräi beäntweren. 68 Länner maache bei dëser 5. Editioun mat. D'Resultater vum Test ginn am Dezember 2013 publizéiert.",
+        "instruction":"Fais un article complet qui explore le thème suivant : \"Brevet communautaire: cour d'appel et greffe au Luxembourg\"",
+        "output":"Den neie Brevet communautaire gëtt bekanntlech geschafen. E Méindeg gouf decidéiert, datt de Siège vun der Cour d'appel an de Greffe op Lëtzebuerg kommen. Dat gouf um europäesche Conseil iwwer d'Kompetitivitéit e Méindeg zu Bréissel festgehalen. De Lëtzebuerger Wirtschaftsminister schwätzt vun 60 bis 80 Aarbechtsplazen.Den Etienne Schneider huet och seng Demande erneiert, datt och de Grand-Duché misst vu méi ëffentlechen Hëllefe kënne profitéieren, fir datt déi industriell Produktioun d'Land net verléisst.Fait ass jo, datt zanter Joer ëmmer méi bëlleg Produiten an d'Europäesch Unioun importéiert ginn, déi aus Länner kommen, mat méi niddrege Standarden an der Ëmwelt- oder an der Lounpolitik.Den Etienne Schneider wëll op dësem Plang nach méi intensiv mat der Belsch a mat Holland zesumme schaffen.Hei bleift nach d'Äntwert vun der Kommissioun zu Bréissel ofzewaarden.",
         "instruction_lang":"fr",
         "type":"title_to_article"
     },
     {
-        "instruction":"Rédige un article journalistique factuel à propos du titre suivant : \"Un parrain mafieux arrêté après 30 ans de cavale\"",
-        "output":"An Italien gouf deen ieweschte Chef vun der sizilianescher Cosa Nostra festgeholl. Hie soll an eng Rëtsch Morde verwéckelt sinn. An enger Privatklinik zu Palermo huet d'Police de Matteo Messina Denaro festgeholl. Den Denaro gehéiert zu de meeschtgesichte Mafiosie vun Italien. Hie soll fir eng Parti Morde responsabel sinn, ënnert anerem d'Bommenattentater op d'Mafiajeeër Giovanni Falcone a Paolo Borsellino am Joer 1992. Déi italieenesch Ministerpresidentin Giorgia Meloni huet vun engem \"grousse Succès fir de Staat\" geschwat. De Messina Denaro war ronn 30 Joer op der Flucht.",
+        "instruction":"Crée un article sérieux basé sur ce titre d'information : \"Jenny Warling sortie au premier tour\"",
+        "output":"D'Lëtzebuergerin verléiert am K1 Premier League Tournoi zu Almere an Holland knapp géint déi aktuell Vize-Weltmeeschterin Thouy Emilie. Um Samschdeg de Moien huet d'Jenny Warling no Arbitterdecisioun ganz knapp géint di aktuell Vize-Weltmeeschterin Thouy Emilie aus Frankräich am 1. Tour verluer. No der regulärer Zäit stoung et 3-3. A senger Kategorie (-55kg) waren 32 Athletinnen aus 26 Länner ageschriwwen. D'Thouy Emilie huet am Match duerno 0-1 géint di spéider Finalistin aus Spuenien, d'Ferrer Garcia Cristina, verluer. Dofir gouf et och fir d'Warling keng Chance op e Repêchage.",
         "instruction_lang":"fr",
         "type":"title_to_article"
     },
     {
-        "instruction":"À partir de ce titre, rédige un article clair, structuré et informatif : \"Changement au conseil communal de Mersch\"",
-        "output":"De Gréngen Deputéierten Claude Adam huet seng Demissioun annoncéiert fir sech besser op seng Aarbecht an der Chamber konzentréieren ze kënnen. De Claude Adam war 14 Joer laang an der Mierscher Gemeng aktiv. Wéi d'Wort schreift, réckelt fir hien de fréiere Journalist Tom Graas no.",
+        "instruction":"Développe ce titre en un article de presse cohérent : \"Transport transfrontalier de déchets : quatre poids-lourds sanctionnés\"",
+        "output":"D’Police mellt Kontrolle vu grenziwwerschreidenden Offall-Transport déi lescht 3 Deeg, dat an Zesummenaarbecht mam Environnement. D'Kontrolle waren am Kader vun enger Weiderbildung fir d'Police de la route. Dobäi ware se direkt 3 Mol aktiv, dat de 27. November op der Aire de Capellen a Richtung Lëtzebuerg, den 4. Dezember op der selwechter Plaz awer a Richtung Belsch an de 5. Dezember op der N31 Héicht Péiteng. Am Fokus vun de Kontrolle stoungen d'Pabeieren an d'Autorisatiounen, déi d'Camionneuren dem europäeschen an nationalem Recht no bei Offall-Transporter misste bei sech hunn. Op den dräi Deeg goufen eng 46 Camione kontrolléiert, dobäi goufen 32 Verstéiss festgestallt an och bestrooft. Dës Inspektioune musse duerchgefouert ginn, well se zum nationalen Inspektiounsplang gehéieren, deen all Land op Grond vun de Bestëmmunge vun der europäescher Offall-Veruerdnung erstelle muss. Domadder sollen illegal Offalltransporter verhënnert ginn an et gëtt kontrolléiert, ob geféierlech Offäll richteg gelagert an transportéiert ginn. Donieft wëll een awer och dës Prozesser optimiséieren.",
         "instruction_lang":"fr",
         "type":"title_to_article"
     },
     {
-        "instruction":"À partir du titre suivant, écris un article digne d'un grand quotidien : \"Accident après manoeuvre de dépassement malheureuse\"",
-        "output":"Vill Chance hat e Mëttwoch den Owend géint 8 e Chauffer, deen tëscht Wolper an Iechternach ënnerwee war, a wollt an aneren Auto iwwerhuelen. De Chauffer gouf net verwonnt, ma de materiellen Schued ass ganz héich. Zu Esch an der Clair-Chêne-Strooss war kuerz viru 7 e Mëttwoch den Owend en Auto an eng Mauer gerannt – eng Persoun gouf verwonnt.",
+        "instruction":"Voici un titre d'un journal fictif. Rédige l'article correspondant : \"Le procès débutera le 10 mars\"",
+        "output":"Déi jonk Fra vu Bouneweg war de 15. Januar 2017 verschwonnen. Een Dag dono gouf hir Läich an engem verbrannten Auto am franséische Grenzgebitt fonnt. De Mordprozess am Fall Ana Lopes wäert den 10. Mäerz dëst Joer ufänken, dat schreift d’Lëtzebuerger Wort. Ugeklot ass den Ex-Frënd vun der jonker Fra, a Papp vun engem gemeinsame Kand, deen e puer Wochen nom Doud vun der Fra festgeholl gi war. De Prozess wäert ënner strenge Sécherheetsmesuren oflafen, well de Beschëllegten a seng Famill bei engem anere Prozess zejoert scho ganz aggressiv viru Geriicht opgetruede waren.",
         "instruction_lang":"fr",
         "type":"title_to_article"
     },
     {
-        "instruction":"Schreiw en Text fir eng aktuell Noricht mat dësem Titel:\n\"Putin: Vun e Freideg u muss Gas a Rubel bezuelt ginn\"",
-        "output":"Eegenen Aussoen no huet de russesche President en Dekret ënnerschriwwen, dat auslännesch Keefer russescht Gas mussen a Rubel bezuelen. Verträg géife gestoppt ginn, wann dëst net de Fall wier. Domadder ginn elo westlech Staate gezwongen, fir bei der Gazprombank e Compte ze maachen, fir russescht Gas ze kréien. Onkloer ass bis ewell, ob d'Staate selwer direkt a Rubel musse bezuelen oder ob e Paiement vun Euro a Rubel konvertéiert gëtt.",
+        "instruction":"Schreif e kompletten Artikel iwwer dëst Thema:\n\"Wien wëll Rettungs- a Läschween liwweren\"",
+        "output":"Éisträich wëll d'Ukrain am Kampf géint Russland weider ënnerstëtzen. Wéi de Kanzler Nehammer no engem Gespréich mam Selenskyj ugekënnegt huet, géing Éisträich Rettungs- a Läschween un d'Ukrain liwweren. Den Nehammer huet no der Visitt nach emol betount, datt dee vu Russland ausgeléiste Krich fir Éisträich absolutt inakzeptabel ass. \"Mir si militäresch neutral, awer net, wann et drëm geet, Verbriechen ze benennen a wann et drëm geet, dohinner ze goen, wou tatsächlech Onrecht geschitt\", sou den éisträichesche Kanzler.",
         "instruction_lang":"lb",
         "type":"title_to_article"
     },
     {
-        "instruction":"Formuléier e kompletten Newsbeitrag mat der Iwwerschrëft:\n\"Kläpperei mat Holzbengel an der Stroossbuerger Strooss\"",
-        "output":"Géint 22 Auer gouf der Police eng Kläpperei tëscht enger Partie Leit gemellt, bei där schonn eng Persoun blesséiert war. Wéi et heescht wier eng verbal Ausernanersetzung eskaléiert, wéi ee vun de Männer sengem Géigeniwwer mat engem Bengel op de Kapp geschloen huet. Eng weider Persoun hätt doropshin agegraff a probéiert, den Ugräifer zréckzehalen. Dës Geleeënheet gouf dunn awer vum Affer genotzt, fir sengem Ugräifer mat der Fauscht an d'Gesiicht ze schloen. Op Uerder vum Parquet koum den alkoholiséierten Ugräifer wéinst sengem Behuelen an de Passage Arrest. An och eng weider alkoholiséiert Persoun, déi d'Beamte permanent bei der Aarbecht gestéiert huet, konnt d'Nuecht um Policebüro verbréngen.",
+        "instruction":"Erstell en informativen Artikel fir dësen Titel:\n\"Tierkei soll ukrainesche Weess vu Russland kafen\"",
+        "output":"Obwuel d'Tierkei zougesot huet, datt si dëst net géife maachen, soll d'Land Journalisten no Weess vu Russland kafen, wat an der Ukrain geklaut gouf. Zu deem Resultat komme Journaliste vu Radio Liberty, nodeem si Satellittebiller ausgewäert hunn. Schëffer sollen de Weess vun der Krim, déi Russland jo géint all Rechter annektéiert huet, an tierkesch Häfe bréngen an dobäi d'Radare vun de Schëffer ausmaachen. Dëse systematesche Virgang géif awer ëmmer nees vu Satellitten observéiert ginn, heescht et an der Enquête. Op de Pabeiere soll als Produktiounsland \"Krim, Russland\" stoen. De Weess soll zu Sewastopol op d'Schëffer geluede ginn an der Enquête no haaptsächlech aus de besate Regiounen Cherson a Saporischschja kommen.",
         "instruction_lang":"lb",
         "type":"title_to_article"
     },
     {
-        "instruction":"Formuléier e ganze journalistesche Bericht zu dësem Titel:\n\"\"Recycléiert\" Rakéit gëtt an de Weltall geschoss\"",
-        "output":"Eng éischte Kéier gëtt en Donneschden eng Rakéit lancéiert, déi schonn emol benotzt ginn ass. Si gëtt also recycléiert. Bis ewell ass dat ni gemaach ginn. Fir all Missioun ass eng nei Rakéit gebaut a benotzt ginn. SpaceX wëll an der Nuecht op e Freiden, tëscht Hallefnuecht an 2 Auer, eng éischte Kéier mat enger scho benotzter Rakéit starten. Lëtzebuerg ass och mat am Coup, well d'Rakéit e Satellit vun der Lëtzebuerger SES transportéiert. Mam Recycling sollen d'Vollen däitlech méi bëlleg ginn, rieds geet vu 75% manner Käschte fir de Lancement.",
+        "instruction":"Verfaass en ausféierlechen Zeitungsartikel iwwer:\n\"2 Abriecher waren iwwert eng Terrass an en Haus erakomm\"",
+        "output":"Zu Neiduerf-Weimeschhaff an der Stad gouf der Police géint 2 Auer e Freideg de Moien en Abroch an engem Eefamilljenhaus gemellt. Abriecher hate sech hanne beim Haus iwwert eng Terrassendier Zoutrëtt an d'Gebai verschaaft. D'Abriecher hunn alleguerten d'Reim am Haus duerchsicht. Wéi d'Police d'Haus dunn duerchsicht huet, hunn d'Beamten déi 2 Abriecher op frëscher Dot um 2. Stack vum Haus erwëscht. Op Uerder vum Parquet goufe béid Männer festgeholl a kommen e Freideg am Nomëtteg virun den Untersuchungsriichter.",
         "instruction_lang":"lb",
         "type":"title_to_article"
     },
     {
-        "instruction":"Schreiw e kompletten Newsartikel zum Thema:\n\"Militärmanöver sollen net méi u grouss Klack gehaange ginn\"",
-        "output":"An Zukunft sollen d’Manöveren tëscht Südkorea, Japan an den USA méi diskret gehandhaabt ginn. Dat mellt de Sender CNN a berifft sech op Aussoe vun direkt e puer Regierungsbeamten. Esou wéilte sech d’Akteuren nämlech méi Spillraum fir kriddeleg Gespréicher an de concernéierte Konfliktregioune loossen, heescht et. An der Lescht war vun dëser Diskretioun net vill ze spieren. Den amerikanesche President Donald Trump huet méi wéi eng Kéier ëffentlech Manöveren ugekënnegt a mat Aussoen provozéiert. Bis ewell hunn d’USA Übungen ëmmer ëffentlech gemaach, och fir net reprochéiert kënnen ze kréien, datt si heemlech eng Militärattack preparéieren.",
+        "instruction":"Schreiw e komplette Bäitrag fir eng Neiegkeet zum Thema:\n\"US-Zentralbank schrauft de Leetzëns an d'Luucht\"",
+        "output":"Mat enger weiderer staarker Augmentatioun vum Zënssaz, versicht déi US-amerikanesch Noutebank déi héich Inflatioun an de Grëff ze kréien. Konkret klëmmt d'Leetzënsen ëm 0,75 Prozentpunkten. Dës leie lo tëscht 2,25% an 2,5%. Bis Enn vum Joer gëtt mat engem Zënsniveau kloer iwwer 3% gerechent. Sou eng Zënshausse mécht Prête méi deier a bremst d'Nofro. Dat hëlleft d'Inflatioun ze drécken, schwächt awer och de Wirtschaftswuesstem.",
         "instruction_lang":"lb",
         "type":"title_to_article"
     },
     {
-        "instruction":"Schreif e vollstännegen Informatiounsbeitrag zum Thema:\n\"De 24. September ass d'Jobdag, gekoppelt mat engem Léierplazendag\"",
-        "output":"Duerch d'Krise si vill Leit op der Sich no Aarbecht. Dowéinst invitéiert RTL Iech op den Jobdag. Vu Moies 8 Auer u presentéieren Patronen hier fräi Aarbechts- a Léierplazen hei um Radio an Dir kritt wéi gewinnt méi Informatiounen um Telefon 1381. 14 Patronen live um Radio an nach vill aaner Job Offeren op jobs.rtl.lu. Dir sicht och nei Mataarbechter fir äre Betrib? Da Registréiert är fräi Plazen elo op jobdag.lu. Den RTL Jobdag, en Donneschdeg 24. September op RTL. Zesumme mat der ADEM.",
+        "instruction":"Formuléier e ganze journalistesche Bericht zu dësem Titel:\n\"An Däitschland gëtt weider no deem klengen Arian gesicht\"",
+        "output":"Zanter 4 Nuechte gëtt de klenge Bouf vu 6 Joer an Niedersachsen vermësst. Bei der Sich goufen elo Kannerlidder gespillt a sougenannt *Skybeamer» agesat. Dat si staark Scheinwerfer, déi eppes an den Himmel projezéieren. Si solle bei der Sich an der Nuecht hëllefen. De klenge Bouf, deen Autist ass, gëtt zanter e Méinden den Owend vermësst. 400 Zaldoten, Polizisten, Secouristen a Fräiwëlleger sichen nom Kand. Haut sollen och Garagen, Schäpp an Dreckskëschten duerchsicht ginn, wou de Bouf sech kéint verstoppt hunn.",
         "instruction_lang":"lb",
         "type":"title_to_article"
     },
     {
-        "instruction":"Schreiw en ausféierlechen Artikel baséiert op dëser Iwwerschrëft:\n\"Japaner Ryoyu Kobayashi op en Neits de Stäerksten\"",
-        "output":"No senger 4. Victoire an dëser Saison gëllt de Kobayashi als Top-Favorit op d'Victoire bei der Véierschanzentournée-Tournée, déi nächst Woch. Den 22 Joer jonke Ryoyu Kobayashi huet sech e Sonndeg mat Spréng op 144 Meter an 137 Meter d'Victoire beim Weltcup zu Engelberg geséchert a säi Virsprong am Gesamtweltcup weider ausgebaut. Mat sengem éischte Sprong hat de Japaner souguer de Schanzerekord vum Domen Prevc egaléiert. Hannert dem Kobayashi si mam Pjotr Zyla a mam Kamil Stoch zwee polnesch Athleten op d'Plazen zwee an dräi komm. De Karl Geiger ass um Sonndeg de 4. ginn an hat ëmgerechent knapp 5 Meter Réckstand op de Gewënner. Um Samschdeg war den Däitschen de Beschten. De Geiger hat sech virum Piotr Zyla aus Polen an dem Daniel Huber aus Éisträich behaapt. Fir hie war et déi éischt Victoire am Weltcup a senger Karriär.",
+        "instruction":"Schreif e kompletten Zeitungsartikel baséierend op dësem Titel:\n\"Maschinnepistoul fonnt, déi aus där Zäit stame kéint\"",
+        "output":"An déi Joerzéngten-al Enquête ronderëm d’Tueurs de Brabant an der Belsch, kënnt nees nei Beweegung. Ufank den 80er-Jore waren an enger bluddeger Serie vun Iwwerfäll a Mord, 28 Leit ëmbruecht ginn. D’Täter si bis haut net bekannt. Viru Kuerzem hunn awer Fräizäit-Fëscher eng Maschinne-Pistoul aus dem Canal de damme, a Flandern gezunn, déi aus der Zäit vun den Tueurs de Brabant kéint stamen. Dovunner geet op d’mannst de parquet fédéral zu Bréissel aus. D’Waff kéint bei engem Iwwerfall op e Supermarché zu Nivelles am Joer 1983 benotzt gi sinn. Eng Enquête wier amgaangen.",
         "instruction_lang":"lb",
         "type":"title_to_article"
     },
     {
-        "instruction":"Formuléier e ganze journalistesche Bericht zu dësem Titel:\n\"Fréier Regierungscheffin Aung San Suu Kyi soll viru Geriicht kommen\"",
-        "output":"D'Militär ass am Myanmar un der Muecht an huet eng Rei Politiker ënner Hausarrest gesat, dorënner och déi fréier Regierungscheffin Aung San Suu Kyi. Der Politikerin, déi och schonns de Friddensnobelpräis gewonnen huet, soll elo de Prozess gemaach ginn. Schlëmmstefalls kéint si d'Doudesstrof kréien. D'Militär hat sech an der Nuecht op e Méindeg zeréck un d'Muecht geputscht, nodeems eréischt virun 10 Joer demokratesch Reformen ageleet goufen. Berichter no sollen och aner Politiker viru Geriicht gestallt ginn, dat wéinst \"Hochverrat\". Dorop stinn am Myanmar d'Doudesstrof oder bis zu 20 Joer Prisong. D'Militär huet e Méindeg fir de Myanmar en Ausnamezoustand vun engem Joer ordonéiert. Ënnert anerem goufen d'Fluchhäfen zougemaach. D'USA an d'EU wëlle Sanktiounen decidéieren.",
+        "instruction":"Schreif en detailléierten Zeitungsartikel mat dëser Headline:\n\"De Miralem Pjanic gëtt fir 1 Joer u Besiktas Istanbul ausgeléint\"",
+        "output":"Nodeems de Pjanic beim FC Barcelona net wierklech vill Spillzäit kritt, ass et d'Nouvelle, dass de Mëttelfeldspiller u Besiktas Istanbul ausgeléint gëtt. Eng Kafoptioun soll et allerdéngs net ginn. Den Deal gëllt elo mol bis den 30. Juni 2022. 30 mol ass de Pjanic am Triko vum FC Barcelona op den Terrain, dovun 19 mol an der Liga, 8 mol an der Champions League 1 mol an der Copa del Rey an 2 mol am Spuenesche Super Cup.",
         "instruction_lang":"lb",
         "type":"title_to_article"
     },
     {
-        "instruction":"Erstell e ganzen Zeitungsartikel zum Thema:\n\"Weltbevëlkerung wäert wuel am November op iwwer 8 Milliarde klammen\"",
-        "output":"Déi duerchschnëttlech Liewenserwaardung gëtt iwwerdeems och ëmmer méi héich. 2019 louch se bei 72,8 Joer. 2050 sollen et fënnef Joer méi sinn. Ëm de 15. November dëst Joer wäerte méi wéi 8 Milliarde Leit op eiser Äerd liewen. Déi Prognos kënnt vun der UNO, déi seet, dass mer zwar ëmmer weider wuessen, awer ëmmer manner séier. Fir déi éischte Kéier zanter den Opzeechnunge vun de Vereenten Natiounen am Joer 1950 ass den Taux vum weltwäite Bevëlkerungswuesstem op ënner 1 Prozent gefall. Am Joer 2080 dierft d'Welt-Populatioun bei 10,4 Milliarde leien, an da wier Schluss. Bei där Zuel soll et da stabel bleiwen. Dorobber géife sämtlech ekonomesch, sozial a geopolitesch Tendenzen hindeiten. Am Laf vum Joer 2023 soll Indien der Prognos no iwwregens China als Land mat de weltwäit meeschten Awunner iwwerhuelen. A China geet d'Awunnerzuel op Grond vun enger niddreger Gebuertenzuel an Zukunft zeréck.",
+        "instruction":"Verfaass en ausféierlechen Zeitungsartikel iwwer:\n\"Iwwer 140.000 Persounen op der Flucht virun de Flamen\"",
+        "output":"A Kalifornien kämpfen d'Pompjeeën antëscht géint iwwer 560 Groussbränn. Wéi d'Autoritéiten matdeelen, hu sech d'Bränn mëttlerweil op grouss Deeler vum US-Bundesstaat Kalifornien verbreet. Bis ewell konnten eréischt 10 Prozent vun de Bränn geläscht ginn. Eng Surface vun der Gréisst vum Saarland (3.100 Quadratkilometer) gouf vun de Flamen zerstéiert. D'Zuel vun den Doudesaffer ass op 6 geklommen, iwwer 140.000 Mënschen hunn hir Haiser misse verloossen. Méi wéi 13.700 Pompjeeën aus den USA a Kanada sinn am Asaz. Grond fir d'Bränn waren zum groussen Deel Blëtzer, déi ageschloe sinn. Bannent 72 Stonne goufe ronn 12.000 Blëtzer gemellt. Déi extrem Dréchent an Hëtzt hunn d'Bränn verstäerkt. An de Bezierker San Mateo a Santa Cruz hunn d'Leit an den Autoen oder un de Plagen iwwernuecht, Touriste goufen opgeruff, Hoteller a Vakanzewunnengen ze verloossen.",
         "instruction_lang":"lb",
         "type":"title_to_article"
     },
     {
-        "instruction":"Erstell e journalisteschen Artikel mam Titel:\n\"EU mécht sech Suergen ëm d'Klamme vun der Gewalt am Land\"",
-        "output":"Den EU-Aussebeoptraagten Josep Borrell weist sech besuergt. Bei Attacke vu presuméierte Banden si kuerz virdrun op d'mannst 10 Leit gestuerwen. Dës Attacken, esou de Borrell, wieren \" eng direkt Attack op d'Demokratie an de Rechtsstaat\". D'EU géif kloer op der Seit vun de Bierger vum Ecuador stoen an dréckt seng Solidaritéit den Affer géigeniwwer aus.",
+        "instruction":"Verfaass e Bericht zu dësem Titel:\n\"Patrick Grettnich net méi Directeur Sportif beim Stater Racing\"",
+        "output":"Den 48 Joer ale fréiere Stiermer gëtt vum Iles Haddadji ersat. De Patrick Grettnich huet beim Stater Racing als Directeur Sportif opgehalen. Den 48 Joer ale fréiere Stiermer, deen zanter 2017 um Verluerekascht war, an do och d'Funktioun vum Trainer schonn hat, gëtt vum Iles Haddadji ersat. Den 30 Joer alen Haddadji war ënnert anerem scho Spiller zu Diddeleng an zu Munneref.",
         "instruction_lang":"lb",
         "type":"title_to_article"
     },
     {
-        "instruction":"Formuléier e ganze journalistesche Bericht zu dësem Titel:\n\"Victoirë fir Bob Haller a Jenny Gloden\"",
-        "output":"Zu Bieles huet de Bob Haller de Cross Country gewonnen. Um Podium stoungen nach den Jimmy Keiffer an de Chris Felten. Bei den Damme war d'Jenny Gloden déi Séierst. Hannert der Leeferin vun der Fola sinn d'Anny Wolter an d'Sandra Lieners iwwer de wäisse Stréch gelaf. Bei der Europameeschterschaft zu Dublin an Irland huet iwwerdeems de Lëtzebuerger Ruben Querinjean eng staark Leeschtung gewisen a sech bei den U23 Bronze geséchert.",
+        "instruction":"Schreif en Zeitungsartikel zu dësem Titel:\n\"Mam Dylan Pereira iwwert seng Saison am Porsche Supercup\"",
+        "output":"All Méindeg gëtt et eng nei Episod mat Invitéen aus der nationaler an internationaler Sportswelt. Am RTL Podcast „Drëtt Hallschent, de Sport-Talk“ ass dës Woch den Dylan Pereira eisen Invité. Am Gespréich mam Serge Pauly a Rich Simon erzielt den Dylan Pereira eis, wéi seng Saison am Porsche Supercup verlaf ass a gëtt eis och een Abléck hannert d'Kulisse vun der prestigiéiser Kompetitioun. De komplette Podcast fannt Dir och op Spotify an iTunes.",
         "instruction_lang":"lb",
         "type":"title_to_article"
     },
     {
-        "instruction":"Was ist die Bedeutung der Nationalbibliothek Luxemburgs?",
-        "output":"D'Nationalbibliothéik ass déi wichtegst zentral Dokumentatiounsplaz vum Land. Si sammelt all déi zu Lëtzebuerg gedréckten an editéiert Verëffentlechungen a keeft am Ausland editéiert Verëffentlechunge mat Bezuch op Lëtzebuerg oder vu Lëtzebuerger. Hir Luxemburgensia-Ofdeelung ëmfaasst 150.000 Bänn an 3.000 Zäitschrëftentitel.",
+        "instruction":"Beschreibe die aktuelle Regel zur Bestimmung von Schaltjahren im gregorianischen Kalender.",
+        "output":"Zanter der Aféierung vum gregorianesche Kalenner gëllt:\n\n Nëmme Joren, déi ouni Rescht duerch 4 deelbar sinn, si Schaltjoren.\n Ausnam: Joren, déi ouni Rescht duerch 100 deelbar sinn, si keng Schaltjoren.\n Ausnam zur Ausnam: Joren, déi ouni Rescht duerch 400 deelbar sinn, si Schaltjoren.",
         "instruction_lang":"de",
         "type":"wikipedia"
     },
     {
-        "instruction":"Wer hat die Verwendung der Sternhelligkeit zur Bestimmung ihrer Größe beschrieben und wann?",
-        "output":"D'Hellegkeet vu Fixstäre fir d'Bestëmmung vun hirer Gréisst gouf schonn 1925 vum schweedesch-däneschen Astronom Svante Elis Strömgren a sengem Buch Die Haaptprobleme der modernen Astronomie beschriwwen.",
+        "instruction":"Beschreibe den Kanton Montlouis-sur-Loire.",
+        "output":"De Canton de Montlouis-sur-Loire ass eng franséisch administrativ Andeelung am Arrondissement Tours, am Departement Indre-et-Loire an der Regioun Centre.",
         "instruction_lang":"de",
         "type":"wikipedia"
     },
     {
-        "instruction":"Beschreibe Stenia Zapalowskas frühe Karriere und wie der Zweite Weltkrieg sie beeinflusst hat.",
-        "output":"D'Stenia Zapalowska gouf 1937 an de Ballet-Ensembel vun der Warschauer Oper opgeholl. Hir Carrière gouf duerch den Zweete Weltkrich op d'Kopp geheit. Nodeem si sech am August 1943 mat hirem zweete Mann, dem lëtzebuergeschen Acteur Florent Antony (1913-1974), bestuet hat, konnt si mat him Pole verloossen an ass zu Berlin am Rose-Theater als Dänzerin a Choreographin ënnerkomm.",
+        "instruction":"War Alex Laurent Mitglied einer Elite-Sportabteilung?",
+        "output":"Hie war Member vun der Section sports d'élite de l'armée.",
         "instruction_lang":"de",
         "type":"wikipedia"
     },
     {
-        "instruction":"Wann wurde Shimon Peres zum Präsidenten Israels gewählt und wer ist ihm nachgefolgt?",
-        "output":"Den 13. Juni 2007 gouf hie vun der Knesset, dem israeelesche Parlament, als Nofollger vum Mosche Katzav zum néngte Staatspresident vun Israel gewielt. Hien huet dës Fonctioun de 15. Juli 2007 ugetrueden. Den 10. Juni 2014 gouf de Reuven Rivlin zu sengem Nofollger gewielt.",
+        "instruction":"Mit wem hast du mit Henri Attal in mehr als 100 Filmen gespielt?",
+        "output":"Eleng oder zesumme mam Dominique Zardi huet hien a méi wéi 100 Filmer matgespillt besonnesch a Filmer vum Claude Chabrol a Jean-Pierre Mocky.",
         "instruction_lang":"de",
         "type":"wikipedia"
     },
     {
-        "instruction":"Wann und wie bist du gestorben, Lenin?",
-        "output":"E blouf nach bal e ganzt Joer un d'Bett gefesselt, bis zu sengem Doud am Alter vun 53 Joer, den 21. Januar 1924.",
+        "instruction":"Welche Dienste und Verwaltungen fallen in Luxemburg in die Zuständigkeit des Justizministeriums?",
+        "output":"D'Servicer a Verwaltungen déi ënnert d'Kompetenz vum Justizministère falen, sinn am Arrêté grand-ducal vum 28. Mee 2019 festgehalen. Dozou gehéieren ë. a.: Prisongsverwaltung.",
         "instruction_lang":"de",
         "type":"wikipedia"
     },
     {
-        "instruction":"Nenne einige historische Ereignisse, die am 4. Februar passiert sind.",
-        "output":"293: De réimesche Keeser Diokletian féiert d'Tetrarchie (\"Regierung zu véier\") an.\n1789: Den George Washington gëtt zum éischte President vun de Vereenegte Staaten gewielt.\n1791: Frankräich: Eed op d'Constitutioun bei der Versammlung vun de Paschtéier.\n1794: Frankräich: D'Convention nationale schaaft d'Sklaverei an der Metropol an an de Kolonien of.\n1938: Den Adolf Hitler ernennt sech selwer zum Oberbefehlshaber vun der däitscher Wehrmacht\n1945: Op der Konferenz vu Jalta kommen de Josef Stalin, de Franklin Delano Roosevelt an de Winston Churchill zesummen.\n1948: Sri Lanka gëtt onofhängeg.\n1997: Südafrika kritt eng nei Verfassung.\n2003: Jugoslawien nennt sech ëm a Serbien a Montenegro.",
+        "instruction":"Gib die Namen und Berufe der im Text genannten Personen an, die im Monat Juni geboren wurden.",
+        "output":"28. Juni: Pierre Joseph de Beauchamp, franséischen Diplomat an Astronom.",
         "instruction_lang":"de",
         "type":"wikipedia"
     },
     {
-        "instruction":"Beschreibe das Tiangong-Raumstationsprogramm und seinen Zweck.",
-        "output":"Tiangong (天宫=Tiāngōng =Himmelspalast) ass e Raumstatiouneprogramm vun der Volleksrepublik China. 2011 gouf d'Raumstatioun Tiangong 1 gestart, an Tiangong 2 de 15. September 2016. D'Erkenntnesser sollen an de Bau, Start a Betrib vun enger grousser Raumstatioun fléissen.",
+        "instruction":"Beschreibe die frühe Entwicklung des Buch- und Bibliothekssystems in Luxemburg.",
+        "output":"D'Buch- a Bibliothéikswiesen zu Lëtzebuerg huet sech opgrond vun der politescher Situatioun zu Lëtzebuerg uganks nëmme lues a lues entwéckelt.",
         "instruction_lang":"de",
         "type":"wikipedia"
     },
     {
-        "instruction":"Was ist am 22. Januar in Tobruk passiert?",
-        "output":"Brittesch Unitéiten erueweren déi libesch Stad Tobruk an huele 25.000 italieenesch Zaldote gefaangen.",
+        "instruction":"Welche Garantien musst du als Richter in Luxemburg bieten?",
+        "output":"D'Riichter mussen impartial an onofhängeg sinn, d. h. si däerfe net Partei ergräifen oder sech vu Virurteeler leede loossen, an d'Organisatioun vun all Geriichtsbarkeet muss déi néideg Garantië bidden datt et keen Zweiwel un der Impartialitéit an der Onofhängegkeet ka ginn.",
         "instruction_lang":"de",
         "type":"wikipedia"
     },
     {
-        "instruction":"Beschreibe das Sternbild Bildhauer und seine Sichtbarkeit von Mitteleuropa aus.",
-        "output":"De Sculptor ass en onschäinbaart Stärebild westlech vum helle Stär Fomalhaut am Piscis Austrinus. Kee vu senge Stären ass méi hell wéi 4. Gréissteklass. Wéinst senger Lag kann ee vu Mëtteleuropa aus nëmmen den nërdlechen Deel gesinn.",
+        "instruction":"Beschreibe die Zusammensetzung der Ober- und Unterarmknochen, die am Ellbogengelenk beteiligt sind.",
+        "output":"Et ass e besonnescht Gelenk, well den ieweschten Aarm aus enger (dem humerus), deen ënneschten aus zwou Schanke besteet.",
         "instruction_lang":"de",
         "type":"wikipedia"
     },
     {
-        "instruction":"Was ist der Schwerpunkt der Ben-Gurion-Akademie Midreschet Ben Gurion?",
-        "output":"Dës, vum Ben Gurion gegrënnt Negev-Héichschoul befaasst sech virun allem mat der Fro vum Benotzen a vun der Entwécklung vun de Wüstegebidder.",
+        "instruction":"Gib eine kurze Beschreibung des Kantons Saint-Médard-en-Jalles.",
+        "output":"De Canton de Saint-Médard-en-Jalles ass eng franséisch administrativ Andeelung am Arrondissement Bordeaux, an der Gironde an der Regioun Nei-Aquitaine.",
         "instruction_lang":"de",
         "type":"wikipedia"
     },
     {
-        "instruction":"Provide a brief description of the Canton de Méréville.",
-        "output":"De Canton de Méréville ass eng fréier franséisch administrativ Andeelung am Arrondissement Étampes, am Departement Essonne an der Regioun Île-de-France.",
+        "instruction":"Provide a brief overview of Kraków including its location, population, and historical significance.",
+        "output":"Kraków ([ˈkrakuf]; op Däitsch: Krakau) ass eng Groussstad op der Wisła, am Süde vu Polen, an Haaptstad vun der Woiwodschaft Klengpolen. Mat ronn 766.000 Awunner, respektiv 1,4 Milliounen Awunner an der grousser Agglomeratioun ass Kraków (Krakau) déi zweetgréisst Stad vu Polen. Den historesche Kär zitt all Joer ca. 9 Milliounen Touristen un. Déi fréier Haaptstad vum Kinnekräich Polen ass am Zweete Weltkrich, anescht wéi Warschau a vill aner polnesch Stied, net zerstéiert ginn. An dëser eelster polnescher Universitéitsstad liewen iwwer 210.000 Studenten.",
         "instruction_lang":"en",
         "type":"wikipedia"
     },
     {
-        "instruction":"When was Liberté de conscience a.s.b.l. founded and where is it located?",
-        "output":"D'Vereenegung gouf 1989 gegrënnt an huet hire Sëtz an der Stad Lëtzebuerg.",
+        "instruction":"Who replaced André Paul Roeltgen as president of the OGB-L and when?",
+        "output":"De 5. Dezember 2019 gouf hie vun der Nora Back op deem Posten ersat.",
         "instruction_lang":"en",
         "type":"wikipedia"
     },
     {
-        "instruction":"Provide a brief description of Barges.",
-        "output":"Barges ass eng franséisch Gemeng am Departement Haute-Saône an der Regioun Bourgogne-Franche-Comté.",
+        "instruction":"Who is Jean-Pierre Talbot and when was he born?",
+        "output":"De Jean-Pierre Talbot ass e belsche Professer a Schauspiller. Hien ass den 12. August 1943 gebuer.",
         "instruction_lang":"en",
         "type":"wikipedia"
     },
     {
-        "instruction":"Who is Jacques Maas and what is his profession?",
-        "output":"De Jacques Maas, gebuer de 7. Abrëll 1957, ass e lëtzebuergesche Geschichtsprofesser an Historiker.",
+        "instruction":"When was Theresia beatified and canonized?",
+        "output":"Si gouf den 29. Abrëll 1923 vum Pius XI séileg an de 17. Mee 1925 helleggesprach.",
         "instruction_lang":"en",
         "type":"wikipedia"
     },
     {
-        "instruction":"Explain the historical significance of Chittagong from the 9th century to the modern era.",
-        "output":"Zanter dem 9. Joerhonnert ass Chittagong eng Handelsplaz déi sech duerch eng räich Geschicht mat islameschen, hindu a buddhisteschen Aflëss auszeechent. Déi modern Stad gouf wärend der brittescher Kolonialzäit als Handelsplattform fir ënner anerem Téi a Pëtrol ausgebaut. Gläichzäiteg huet Chittagong eng zentral Roll an der Resistenz géint déi brittesch Kolonialmuecht gespillt. Och am zweete Weltkrich war d'Stad eng wichteg Militärbasis a Verfleegungsplaz fir déi Alliéiert wärend dem Burmafeldzug géint Japan. No der Deelung vun Indien 1947 ass Chittagong en Deel vun Ost-Pakistan ginn. 1971 huet sech Ost-Pakistan géint dem West-Pakistan säi Refus rebelléiert, d'Resultater vun den demokratesche Walen unz'erkennen, an d'Onofhängegkeet vun Ost-Pakistan (Bangladesch) gouf am selwechte Joer zu Chittagong erkläert. Als Konsequenz war d'Stad wéi de Rescht vum Land wärend dem Befreiungskrich Zeie vun enger Séiblockad a vu schlëmme Massaker duerch d'pakistanesch Arméi.",
+        "instruction":"Explain what a Lüsterklemm is and its primary use.",
+        "output":"Eng Lüsterklemm ass e klengt Verbindungselement dat dozou déngt zwou oder méi elektresch Litze mateneen ze verbannen. Den Numm kënnt dohier well se haaptsächlech beim Montéiere vu Lüsteren oder aner Luuchten um Plaffong oder enger Mauer gebraucht ginn.",
         "instruction_lang":"en",
         "type":"wikipedia"
     },
     {
-        "instruction":"Explain the geographical features that shape the Loutrenger Plateau.",
-        "output":"De Loutrenger Plateau gëtt modeléiert (grosso-modo a Süd-Nord-Richtung) vun den Däller vun der Musel, vun der Meuse a vun de Koppe vun der Argonne.",
+        "instruction":"How many maps did Jacob van Deventer draw by 1570 and what happened to them?",
+        "output":"Bis 1570 huet en esou hirer eng 300 gezeechent, déi mat Waasserfaarf gefierft goufen. 222 dovu sinn der an zwéi Reccueilen erhale bliwwen; en drëtte Band ass haut verschwonnen.",
         "instruction_lang":"en",
         "type":"wikipedia"
     },
     {
-        "instruction":"What production companies did Donato Rotunno found?",
-        "output":"1995 huet hien d'Produktiounsfirma Tarantula Luxembourg matgegrënnt, mat där e bis 2020 eng 30 Filmer produzéiert huet. 1996 huet en Tarantula Belgique gegrënnt. Zesumme mat anere Produzenten huet den Donato Rotunno 2013 d'Filmstudioe Filmland zu Kielen matgegrënnt.",
+        "instruction":"Who is Morgan Freeman and when was he born?",
+        "output":"De Morgan Freeman, gebuer den 1. Juni 1937 zu Memphis am Tennessee als Morgan Porterfield Freeman, Jr., ass en US-amerikanesche Schauspiller.",
         "instruction_lang":"en",
         "type":"wikipedia"
     },
     {
-        "instruction":"What administrative change affected De Réidingshaff before September 1, 2023?",
-        "output":"Virum 1. September 2023 huet de Réidingshaff zu der Gemeng Wal gehéiert, déi du mat der Gemeng Groussbus zu der neier Gemeng Groussbus-Wal fusionéiert huet.",
+        "instruction":"What was agreed upon in the secret Sykes-Picot Agreement on May 16?",
+        "output":"16. Mee: Am geheime Sykes-Picot-Accord leeë Frankräich a Groussbritannien hir Interessen am Noen Osten, nom Enn vum Osmanesche Räich fest.",
         "instruction_lang":"en",
         "type":"wikipedia"
     },
     {
-        "instruction":"Who was Artur Fischer and what is he known for?",
-        "output":"Den Artur Fischer, gebuer den 31. Dezember 1919 zu Tumlingen (haut eng Sektioun vu Waldachtal), an och do de 27. Januar 2016 gestuerwen, war en däitschen Entreprener an Erfinder.",
+        "instruction":"Describe the administrative status of the Canton d'Aubeterre-sur-Dronne after the 2014 reform.",
+        "output":"De Canton d'Aubeterre-sur-Dronne ass eng fréier franséisch administrativ Andeelung am Arrondissement Angoulême, an der Charente an der Regioun Nei-Aquitaine. Bei der Kantonalreform vun 2014 gouf de Kanton ofgeschaaft.",
         "instruction_lang":"en",
         "type":"wikipedia"
     },
     {
-        "instruction":"When and where did Simon Wright make his tour debut with AC\/DC?",
-        "output":"Säin Tourdebüt hat hien op der Flick of the Switch-Tour, déi vun Oktober bis Dezember 1983 duerch d'USA gefuer ass.",
+        "instruction":"Who is Halle Berry and where was she born?",
+        "output":"D'Halle Maria Berry, gebuer de 14. August 1966 zu Cleveland am Ohio, ass eng US-amerikanesch Filmschauspillerin.",
         "instruction_lang":"en",
         "type":"wikipedia"
     },
     {
-        "instruction":"Quand est-ce que Jörg Andreas Kachelmann a épousé l'étudiante impliquée dans son affaire ?",
-        "output":"Nach wärend dem Prozess hat e sech den 9. Mäerz 2011 mat där Studentin bestuet, déi och bei senger Verhaftung bei him war.",
+        "instruction":"Le Aalt Stadhaus a-t-il été nommé pour des prix d'architecture ?",
+        "output":"De Kulturzentrum gouf fir de Mies-van-der-Rohe-Präis 2015 nominéiert, deen awer schliisslech d'Philharmonie Stettin krut.",
         "instruction_lang":"fr",
         "type":"wikipedia"
     },
     {
-        "instruction":"Quand et par qui as-tu découvert l'astéroïde Hespéria ?",
-        "output":"Den Objet gouf den 29. Abrëll 1861 vum Giovanni Schiaparelli entdeckt.",
+        "instruction":"Quels composants nutritionnels contiennent les Rommelsschnëtz ?",
+        "output":"Rommelsschnëtz enthalen Zocker a Réifaseren, a wéineg Fett oder Proteinnen.",
         "instruction_lang":"fr",
         "type":"wikipedia"
     },
     {
-        "instruction":"Quand as-tu inauguré le Monument Jean-Schortgen et quelle était l'occasion ?",
-        "output":"D'Monument gouf um Sonndeg, den 2. Mee 1920, een Dag nom zweeten Doudesdag vum Schortgen, ageweit.",
+        "instruction":"Fournis une brève description du film 'My Life with Caroline'.",
+        "output":"My Life with Caroline ass en US-amerikanesche Film vum Lewis Milestone aus dem Joer 1941.",
         "instruction_lang":"fr",
         "type":"wikipedia"
     },
     {
-        "instruction":"Qui était Fritz Schneider et quelles étaient ses principales professions ?",
-        "output":"De Fritz (François) Schneider, gebuer den 18. Januar 1900 zu Esch-Uelzecht a gestuerwen de 17. Oktober 1955 an der Stad Lëtzebuerg, war e lëtzebuergesche Professer a Politiker.",
+        "instruction":"Qu'est-ce qui est significatif à propos de la découverte de la lune de Eugenia, Petit-Prince ?",
+        "output":"Nom Dactyl war dëst déi zweet Entdeckung vun engem Asteroidemound.",
         "instruction_lang":"fr",
         "type":"wikipedia"
     },
     {
-        "instruction":"Dans combien de films et d'émissions de télévision Harry Andrews est-il apparu ?",
-        "output":"Hie war an iwwer 100 Kinos- an TV-Filmer ze gesinn.",
+        "instruction":"Décris les caractéristiques et la qualité du vin Pinot noir.",
+        "output":"De Pinot noir gëtt e gudde roude Wäin mat enger schéiner Faarf a vill Aromen dee sech ganz gutt lagere léisst.",
         "instruction_lang":"fr",
         "type":"wikipedia"
     },
     {
-        "instruction":"Décris l'origine et la composition du Régiment de La Tour d'Auvergne.",
-        "output":"De Régiment de La Tour d'Auvergne gouf den 30. September 1805 zu Wissembourg op d'Bee gestallt. E bestoung dunn aus 3 Batailloune vun haaptsächlech däitschen Zaldoten, bei déi och nach verschidden aner Nationalitéite geprafft goufen. E krut säin Numm wéinst sengem éischte Kommandant dem Colonel Godefroy de La Tour d'Auvergne.",
+        "instruction":"Quelle était ta profession avant de rejoindre l'armée, Władysław Sikorski ?",
+        "output":"Hie war vu Beruff Ingenieur am Genie Civil an huet sech am Éischte Weltkrich dem sozialisteschen antirussesche Generol Józef Piłsudski ugeschloss.",
         "instruction_lang":"fr",
         "type":"wikipedia"
     },
     {
-        "instruction":"Qu'as-tu fait après avoir déménagé à l'Observatoire universitaire de Vienne en 1880 ?",
-        "output":"Am Joer 1880 wiesselt hien op den Universitéitsobservatoire Wien op eng Assistenteplaz, fir um deemools weltgréissten 68 cm-Refrakter miissen ze kënnen. Vun do aus reforméiert hien d'Bunnberechnunge vun den Asteroiden op internationaler Basis.",
+        "instruction":"Décris la galaxie NGC 4214 et ses caractéristiques.",
+        "output":"Den NGC 4214 ass eng irregulär Galaxis, déi ronn 13 Millioune Liichtjoer vun eiser Äerd ewech ass. Am NGC 4214 entsti vill nei Stären a Stärekéip, z'erkennen um wäiss-bloe Liicht. D'Wëssenschaftler huelen un, datt déi masseräich Stärekéip am Zentrum scho bal als Supernovae explodéiere kéinten.",
         "instruction_lang":"fr",
         "type":"wikipedia"
     },
     {
-        "instruction":"Où peux-tu trouver des panneaux d'information sur le sentier de randonnée ?",
-        "output":"Informatiounspanneaue gëtt et zu: Wäiswampech, Ëlwen, Klierf, Draufelt, Lellgen, Kautebaach, Dikrech.",
+        "instruction":"Quelle acquisition importante as-tu faite avec Luxempart à l'été 2007 ?",
+        "output":"Am Summer 2007 huet d'Luxempart d'Audiolux komplett iwwerholl andeems se d'Minoritéitsaktionäre mat Boergeld an Aktien ausbezuelt huet.",
         "instruction_lang":"fr",
         "type":"wikipedia"
     },
     {
-        "instruction":"Résume les principales raisons du déclenchement de la huitième guerre de religion en France.",
-        "output":"Den aachten a leschte Konflikt an dëser laanger Serie vu Reliounskricher gëtt och nach Kricher vun der Liga genannt. Dëse Konflikt brécht no véier Joer vu relativem Fridden aus, well den Henri vun Navarra duerch d'Salescht Gesetz en Urecht op de franséischen Troun huet, nodeem den d'Alençon den 10. Juni 1584 gestuerwen ass. Den Hoke bei der ganzer Saach ass, datt den Henri Protestant ass - onméiglech fir Frankräich. D'Liga setzt sech op en Neits zesummen, a gëtt kräfteg vum spuenesche Kinnek Philippe II. ënnerstëtzt (Traité vu Joinville, 31. Dezember 1584).",
+        "instruction":"Comment l'analyse chimique des roches volcaniques peut-elle te fournir des informations sur la genèse du magma ?",
+        "output":"Wann déi partiell Fusioun duerch e Vulkan ausbrécht spigelt sech d'Zesummesetzung an der Lava zeréck. Soumat léisst déi cheemesch Analys vu Vulkangestengs Réckschlëss op déi eventuell Déift vun der Magmagenesis an op d'Ausgangsgestengs zou.",
         "instruction_lang":"fr",
         "type":"wikipedia"
     },
     {
-        "instruction":"Quels pays étaient automatiquement qualifiés pour la finale du Concours Eurovision de la chanson 2023 ?",
-        "output":"Déi 26 Länner an der Finall waren: Déi „5 Grouss“ (Big-5): Frankräich, Däitschland, Spuenien, Italien a Groussbritannien; Déi bescht 10 Länner aus der éischter Halleffinall; Déi bescht 10 Länner aus der zweeter Halleffinall; De Gewënner vum ESC 2022, d'Ukrain.",
+        "instruction":"Fournis une brève description de Saint-Gobert.",
+        "output":"Saint-Gobert ass eng Gemeng am franséischen Departement Aisne an der Regioun Hauts-de-France.",
         "instruction_lang":"fr",
         "type":"wikipedia"
     },
     {
-        "instruction":"Beschreif d'Verännerungen an der Publikatiounsfrequenz vum Magazin Revue zënter senger Grënnung.",
-        "output":"Am Ufank koum d'Revue all 14 Deeg eraus, vun 1949 un all Woch.",
+        "instruction":"Gëff eng kuerz Beschreiwung vum Kanton Sotteville-lès-Rouen-Ouest.",
+        "output":"De Canton de Sotteville-lès-Rouen-Ouest ass eng fréier franséisch administrativ Andeelung am Arrondissement Rouen, am Departement Seine-Maritime an der Regioun Normandie.",
         "instruction_lang":"lb",
         "type":"wikipedia"
     },
     {
-        "instruction":"Wat ass d'Thema vum Carlo Vögele sengem Kuerzfilm Wurst?",
-        "output":"Och en anere Kuerzfilm, Wurst, och nees a Stop-Motion, wou Wirschtecher a Pouleten wéi Mënschen op der Plage an der Sonn leien, ze broden, hat Succès doruechter.",
+        "instruction":"Beschreif den Zweck vum Brand Your Band Concours.",
+        "output":"Brand Your Band war e lëtzebuergesche Museksconcours fir lokal Gruppen, deen 2011 vum Tom Winandy a vum Patrick Floener gegrënnt gouf. Am Concours goung et dorëmmer, enger Grupp zu enger gewësse Bekanntheet zu Lëtzebuerg ze hëllefen an hir eng Markenidentitéit ze verpassen.",
         "instruction_lang":"lb",
         "type":"wikipedia"
     },
     {
-        "instruction":"Wat bedeit et, wann eng Vermutung widderluechtbar ass?",
-        "output":"Eng Presomptioun gëtt einfach genannt wa se refragabel ass, d. h. wa se widderluecht a gebrach däerf ginn.",
+        "instruction":"Gëff eng kuerz Beschreiwung vu Vandelainville.",
+        "output":"Vandelainville ass eng franséisch Gemeng an der Meurthe-et-Moselle an der Regioun Grand Est.",
         "instruction_lang":"lb",
         "type":"wikipedia"
     },
     {
-        "instruction":"Wou läit d'amerikanescht Gebai?",
-        "output":"Den American Building ass e Gebai an der Uewerstad vun der Stad Lëtzebuerg, um Eck vun der Ënneschtgaass mat der Philippsgaass.",
+        "instruction":"Beschreif d'Lag an d'Nopeschquartiere vum Quartier Gràcia zu Barcelona.",
+        "output":"Den Distrikt Gràcia ass e vun 10 Distrikter vun der Stad Barcelona a Spuenien. E grenzt un d'Distrikter Ensanche am Süden, Sarrià-Sant Gervasi am Westen an Horta-Guinardó am Osten.",
         "instruction_lang":"lb",
         "type":"wikipedia"
     },
     {
-        "instruction":"Op wéi eng Themen hu sech d'Karikature vum Albert Kaiser an der Gewerkschaftszeitung Der Proletarier konzentréiert?",
-        "output":"An der Gewerkschaftszeitung Der Proletarier goufe vun 1923 u Karikature vun him publizéiert bei deenen et haaptsächlech ëm d'Ausbeutung vun de Biergaarbechter gaangen ass. Scho fréi an den 1930er Joren hu sech seng Aarbechte géint de Faschismus geriicht.",
+        "instruction":"Mat wiem huet d'Anne Grethen Lëtzebuerg international am Beachvolleyball vertrueden?",
+        "output":"D'Anne Grethen huet Lëtzebuerg zesumme mat der Norma Zambon op internationalem Niveau am Beachvolleyball vertrueden.",
         "instruction_lang":"lb",
         "type":"wikipedia"
     },
     {
-        "instruction":"Wéi oft huet de Bizzi Klein fir d'Lëtzebuerger Foussballnationalekipp gespillt a wéi vill Goler huet hien geschoss?",
-        "output":"Tëscht dem 27. Oktober 1963 am 5. November 1969 huet de Bizzi Klein 10-mol fir déi lëtzebuergesch Foussballnationalekipp gespillt an dobäi 4 Goler geschoss.",
+        "instruction":"Wat ass déi typesch Meteorrat an d'Geschwindegkeet wärend dem Héichpunkt vun de Quadrantiden?",
+        "output":"Am Maximum sinn 120 bis munnechmol 200 Meteore pro Stonn ze gesinn. Hir Hellegkeet ass net besonnesch grouss an hir Vitess ass an der Moyenne ronn 40 km\/s.",
         "instruction_lang":"lb",
         "type":"wikipedia"
     },
     {
-        "instruction":"Wéi eng Wäerter vu franséische Frang-Banknoute waren am Ëmlaf, ier den Euro agefouert gouf?",
-        "output":"Virun der Aféierung vum Euro den 1. Januar 2002 ware Billjeeën am Wäert vun 20, 50, 100, 200 a 500 Francs am Ëmlaf.",
+        "instruction":"Beschreif d'Besonneschkeeten vun der Flora a Fauna an Australien.",
+        "output":"Wéinst der isoléierter Lag vun Australie si méi wéi 80 % vun den australesche Planzenaarten endeemesch. D'Landschaft gëtt vu méi wéi 600 verschidden Zorte vun Eukalyptusbeem (95 % vum Bambestand) markéiert. Et sinn Akazien- an Eukalyptusaarten, déi do zu Honnerte virkommen. Wéinst der äerdgeschichtlecher Entwécklung liewen an Australie Beidelmamendéieren wéi Koalabieren, Känguruen an Urmamendéieren (Protheria) déi Eeër leeën, wéi zum Beispill d'Schnieweldéieren, (Ornithorhynchidae) an de Seechomessekéiseker (Tachyglossidae). Australien ass ausserdeem e Paradäis fir Insekten a Reptiller. Déi meescht sinn harmlos, mä verschidde Spannen a Schlaange sinn héich gëfteg a liewensgeféierlech. Schof, Päerd a Ranner ginn importéiert. 80 % vun de Mamendéieren, 47 % vun de Vullen, 89 % vun de Reptiller an 90 % vun de Spannendéieren an Insekte sinn eenzegaarteg.",
         "instruction_lang":"lb",
         "type":"wikipedia"
     },
     {
-        "instruction":"Wéini a wou ass de Pierre Adolphe Schockmel laut verschiddene Quellen gestuerwen?",
-        "output":"Dem Déifferdang Magazin no, wier hien den 12. Dezember 1970 am Nidderkuerer Spidol gestuerwen, laut Luxroots den 9. Dezember 1970 zu Déifferdeng.",
+        "instruction":"Wéi eng Aart gouf no dem Jean Warnimont benannt a wien huet se entdeckt?",
+        "output":"No him gouf d'Strudelwuerm-Aart Dendrocoelum warnimonti (Turbellaria) benannt, déi vum Jules Hoffmann entdeckt an 1964 als nei Aart fir d'Wëssenschaft beschriwwe gouf.",
         "instruction_lang":"lb",
         "type":"wikipedia"
     },
     {
-        "instruction":"Wéi eng bedeitend Ännerung ass ëm 1820 mat der Akademie geschitt?",
-        "output":"Hir haiteg Struktur an Aufgabe krut d'Akademie ëm 1820 vum Jöns Jacob Berzelius.",
+        "instruction":"Gëff eng kuerz Beschreiwung vun der Bedeitung vum 13. Januar am gregorianesche Kalenner.",
+        "output":"Den 13. Januar ass den 13. Dag vum Joer am Gregorianesche Kalenner.",
         "instruction_lang":"lb",
         "type":"wikipedia"
     },
     {
-        "instruction":"Op wéi eng Konscht huet sech de Steve Kaspar vun 1989 bis 1996 konzentréiert, a mat wat huet hie säit 1997 geschafft?",
-        "output":"Vun 1989 bis 1996 huet hien haaptsächlech gezeechent, an zanter 1997 huet hie virun allem mat Video, audiovisuellen Installatiounen a Klangkompositiounen geschafft.",
+        "instruction":"Wéi war dem Jacques Poitrenaud säin éischte Kuerzfilm als Regisseur?",
+        "output":"Als Regisseur huet hien 1956 mat Saint-Germain-en-Laye, cité royale säin éischte Kuerzfilm gedréint.",
         "instruction_lang":"lb",
         "type":"wikipedia"
     }
